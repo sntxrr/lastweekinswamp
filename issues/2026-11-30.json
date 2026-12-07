@@ -1,0 +1,766 @@
+{
+  "schemaVersion": 1,
+  "title": "Last Week in Swamp Club: week of Nov 30 – Dec 6, 2026",
+  "slug": "2026-11-30",
+  "url": "https://lastweekinswamp.club/issues/2026-11-30.html",
+  "window": {
+    "start": "2026-11-30T08:00:00.000Z",
+    "end": "2026-12-07T08:00:00.000Z",
+    "firstDay": "2026-11-30",
+    "lastDay": "2026-12-06"
+  },
+  "generatedAt": "2026-12-07T17:05:21.984Z",
+  "previous": {
+    "slug": "2026-11-23",
+    "url": "https://lastweekinswamp.club/issues/2026-11-23.json"
+  },
+  "counts": {
+    "new": 20,
+    "updated": 66,
+    "prerelease": 0,
+    "yanked": 0,
+    "removed": 4,
+    "minor": 21
+  },
+  "disclaimer": "Generated automatically from public swamp registry data. Summaries are machine-written descriptions of each change, not reviews, and can be wrong; the registry and the extension's source are authoritative. Authors can leave the digest by adding the `no-digest` label to their extension.",
+  "sections": [
+    {
+      "section": "new",
+      "title": "New extensions",
+      "count": 20,
+      "items": [
+        {
+          "name": "@gklijs/linkedin",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.03.1",
+          "summary": "Initial release of the LinkedIn extension, which lets you publish, look up and delete posts as yourself. It includes duplicate-safe delivery and a warning before the access token expires.",
+          "registryUrl": "https://swamp-club.com/extensions/@gklijs/linkedin",
+          "repository": "https://github.com/gklijs/linkedin-swamp"
+        },
+        {
+          "name": "@keeb/claude-maker",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.06.2",
+          "summary": "Claude Maker is a new extension, first released as version 2026.12.06.1 and updated to 2026.12.06.2, that writes a swamp repo's CLAUDE.md from live state without using an LLM. It documents every workflow with its inputs, every behavior method with its arguments, a recipe per workflow, and a catalog of data items.",
+          "registryUrl": "https://swamp-club.com/extensions/@keeb/claude-maker",
+          "repository": "https://github.com/keeb/swamp-claude-maker"
+        },
+        {
+          "name": "@mgreten/meshtastic",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.11.30.2",
+          "summary": "Adds the @mgreten/meshtastic extension, its first release, which lets users inspect and explicitly configure a supported Meshtastic radio with guarded readback. The initial release also added one workflow and updated its binaries, and it was revised through versions 2026.11.30.1 and 2026.11.30.2.",
+          "registryUrl": "https://swamp-club.com/extensions/@mgreten/meshtastic",
+          "repository": "https://github.com/meagerfindings/mgreten-swamp-extensions"
+        },
+        {
+          "name": "@owonwo/agent-run",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.06.1",
+          "summary": "The @owonwo/agent-run extension is a new release that runs a labeled OpenCode session. It checks the Go subscription, falls back when that subscription is unavailable, enforces a wall-clock limit, and returns the transcript with run data.",
+          "registryUrl": "https://swamp-club.com/extensions/@owonwo/agent-run",
+          "repository": null
+        },
+        {
+          "name": "@owonwo/opencode-go-usage",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.06.1",
+          "summary": "Initial release of an extension that queries the OpenCode Go usage endpoint and reports subscription entitlement and the rolling, weekly, and monthly meter state as data. Version 2026.12.06.1 is the first and only version in this window.",
+          "registryUrl": "https://swamp-club.com/extensions/@owonwo/opencode-go-usage",
+          "repository": null
+        },
+        {
+          "name": "@puddleworks/agent-exchange",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.05.1",
+          "summary": "Agent-exchange is a first release of a Herdr extension that passes work between Capture, Factory and Herdr agents as handoffs committed to a Git exchange. It can also run fresh Herdr reviewers or workers whose replies are recorded there, and needs Herdr (hc) and Nightwire's role templates.",
+          "registryUrl": "https://swamp-club.com/extensions/@puddleworks/agent-exchange",
+          "repository": "https://github.com/puddle-works/agent-exchange"
+        },
+        {
+          "name": "@puddleworks/github-repo-provision",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.04.1",
+          "summary": "Reports which repos in a GitHub organisation can reach each selected-visibility org Actions secret, and can, when its inputs ask, create a protected repo with a local clone or grant a repo access to named org secrets. This is the extension's first release, version 2026.12.04.1.",
+          "registryUrl": "https://swamp-club.com/extensions/@puddleworks/github-repo-provision",
+          "repository": "https://github.com/puddle-works/github-repo-provision"
+        },
+        {
+          "name": "@puddleworks/omnifocus-housekeeping",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.02.1",
+          "summary": "Adds the first release of an OmniFocus housekeeping extension, version 2026.12.02.1, which reports on-hold projects that have gone untouched for more than a set number of days. It is read-only and changes nothing in OmniFocus.",
+          "registryUrl": "https://swamp-club.com/extensions/@puddleworks/omnifocus-housekeeping",
+          "repository": "https://github.com/puddle-works/omnifocus-housekeeping"
+        },
+        {
+          "name": "@sntxrr/video-showcase",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.11.30.1",
+          "summary": "A first release of @sntxrr/video-showcase, version 2026.11.30.1, that hosts videos permanently on Cloudflare R2 with a static gallery page, without needing YouTube. This is the extension's initial release, so there is no earlier version to compare against.",
+          "registryUrl": "https://swamp-club.com/extensions/@sntxrr/video-showcase",
+          "repository": "https://github.com/sntxrr/swamp-video-showcase"
+        },
+        {
+          "name": "@steff/ios-simulator-screens",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.04.2",
+          "summary": "Screenshots an iOS app on simulators, with one launch per screen using its own launch arguments, on each device listed. This is the first release of the extension, now at version 2026.12.04.2 after an update that modified one behavior and updated binaries.",
+          "registryUrl": "https://swamp-club.com/extensions/@steff/ios-simulator-screens",
+          "repository": "https://github.com/SteffleCheff/swamp-extensions"
+        },
+        {
+          "name": "@steff/outlook-mail",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.04.2",
+          "summary": "A new extension, @steff/outlook-mail, is published as its first release, with versions 2026.12.04.1 and 2026.12.04.2 in this window. It provides read-only access to a personal Outlook.com or Hotmail mailbox through Microsoft Graph.",
+          "registryUrl": "https://swamp-club.com/extensions/@steff/outlook-mail",
+          "repository": "https://github.com/SteffleCheff/swamp-extensions"
+        },
+        {
+          "name": "@swamp/aws",
+          "family": true,
+          "fromVersion": null,
+          "toVersion": null,
+          "summary": "Added the app, domain_association, environment, integration_configuration, integration_connection, and network_connector models to the AWS AMPLIFYGEN3 infrastructure extension, in its first release.",
+          "registryUrl": null,
+          "repository": null,
+          "members": [
+            {
+              "name": "@swamp/aws/amplifygen3",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/amplifygen3"
+            },
+            {
+              "name": "@swamp/aws/assurance",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/assurance"
+            },
+            {
+              "name": "@swamp/aws/cloudextensions",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/cloudextensions"
+            },
+            {
+              "name": "@swamp/aws/credentialbroker",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/credentialbroker"
+            }
+          ]
+        },
+        {
+          "name": "@swamp/cloudflare/pay-per-use",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.05.1",
+          "summary": "Adds the first release of the Cloudflare pay-per-use extension, which provides infrastructure models for pay-per-use Cloudflare resources. The release notes list one addition: deals.",
+          "registryUrl": "https://swamp-club.com/extensions/@swamp/cloudflare/pay-per-use",
+          "repository": "https://github.com/swamp-club/swamp-extensions"
+        },
+        {
+          "name": "@swamp/piper",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.02.1",
+          "summary": "@swamp/piper is a new extension that runs Piper text to speech locally and stores its output as swamp data. This is the first release, published as version 2026.12.02.1.",
+          "registryUrl": "https://swamp-club.com/extensions/@swamp/piper",
+          "repository": "https://github.com/swamp-club/swamp-extensions"
+        },
+        {
+          "name": "@swamp/piper/samples",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.02.1",
+          "summary": "A new extension, @swamp/piper/samples, makes its first release as version 2026.12.02.1, a sample swamp app where you type text, choose a voice, and Piper speaks it on the swamp host.",
+          "registryUrl": "https://swamp-club.com/extensions/@swamp/piper/samples",
+          "repository": "https://github.com/swamp-club/swamp-extensions"
+        },
+        {
+          "name": "@swamp/voxtype",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.03.1",
+          "summary": "Speech-to-text extension @swamp/voxtype is new in this window, a first release at version 2026.12.03.1 that lets swamp store VoxType speech-to-text output as swamp data. It was published alongside an earlier version, 2026.12.02.1.",
+          "registryUrl": "https://swamp-club.com/extensions/@swamp/voxtype",
+          "repository": "https://github.com/swamp-club/swamp-extensions"
+        },
+        {
+          "name": "@swamp/voxtype/samples",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.02.1",
+          "summary": "A new sample app for the VoxType extension, first released as version 2026.12.02.1. It lets users record a clip in the dashboard, which VoxType then converts to text on the swamp host.",
+          "registryUrl": "https://swamp-club.com/extensions/@swamp/voxtype/samples",
+          "repository": "https://github.com/swamp-club/swamp-extensions"
+        }
+      ]
+    },
+    {
+      "section": "updated",
+      "title": "Updated",
+      "count": 66,
+      "items": [
+        {
+          "name": "@bmonty/tastytrade-readonly",
+          "family": false,
+          "fromVersion": "2026.11.24.2",
+          "toVersion": "2026.12.02.1",
+          "summary": "The @bmonty/tastytrade-readonly extension moved from 2026.11.24.2 to 2026.12.02.1 and adds a read-only marketData method and resource for index, equity, and front-month futures quotes, with futures product codes resolved to their active contract.",
+          "registryUrl": "https://swamp-club.com/extensions/@bmonty/tastytrade-readonly",
+          "repository": "https://github.com/bmontgomery/swamp-tastytrade-readonly"
+        },
+        {
+          "name": "@dmc/forgejo",
+          "family": false,
+          "fromVersion": "2026.11.28.4",
+          "toVersion": "2026.12.06.1",
+          "summary": "Release 2026.12.06.1 of @dmc/forgejo adds a new @dmc/forgejo/repo type for normal (non-admin) accounts, with methods to open a pull request, read its state and status checks, dispatch a Forgejo Actions workflow, and wait for a run to finish.",
+          "registryUrl": "https://swamp-club.com/extensions/@dmc/forgejo",
+          "repository": "https://github.com/danmcclain/swamp-extensions"
+        },
+        {
+          "name": "@dmc/proxmox",
+          "family": false,
+          "fromVersion": "2026.11.18.1",
+          "toVersion": "2026.12.06.1",
+          "summary": "Release 2026.12.06.1 of @dmc/proxmox adds an optional pool argument to createFromImage, a new readHostKey method on the vm resource that reads and fingerprints the SSH host key through the guest agent, and a change so the community-script helper can read its update bin through a declared read-only cat grant.",
+          "registryUrl": "https://swamp-club.com/extensions/@dmc/proxmox",
+          "repository": "https://github.com/danmcclain/swamp-extensions"
+        },
+        {
+          "name": "@dmc/unifi-networks",
+          "family": false,
+          "fromVersion": "2026.11.22.1",
+          "toVersion": "2026.12.04.1",
+          "summary": "The unifi-networks extension (2026.12.04.1) adds user-defined firewall policy management, which creates or updates a named policy with dry runs and post-write verification. Its description and README were updated to match, and the existing VLAN, zone, client and SSID queries are unchanged.",
+          "registryUrl": "https://swamp-club.com/extensions/@dmc/unifi-networks",
+          "repository": "https://github.com/danmcclain/swamp-extensions"
+        },
+        {
+          "name": "@funsaized/hoardarr",
+          "family": false,
+          "fromVersion": "2026.11.29.1",
+          "toVersion": "2026.12.03.1",
+          "summary": "Hoardarr moved from 2026.11.29.1 to 2026.12.03.1 across three intermediate releases.",
+          "registryUrl": "https://swamp-club.com/extensions/@funsaized/hoardarr",
+          "repository": "https://github.com/funsaized/hoardarr"
+        },
+        {
+          "name": "@jeremy/mere-delivery",
+          "family": false,
+          "fromVersion": "2026.11.18.1",
+          "toVersion": "2026.12.06.1",
+          "summary": "The @jeremy/mere-delivery extension moved from 2026.11.18.1 to 2026.12.06.1, adding a composeDeliveryText method and deliveryText resource that build commit and PR text from a subject and optional rationale while keeping validation evidence in separate fields.",
+          "registryUrl": "https://swamp-club.com/extensions/@jeremy/mere-delivery",
+          "repository": "https://github.com/jhuntwork/swamp-extensions"
+        },
+        {
+          "name": "@jeremy/mere-dev",
+          "family": false,
+          "fromVersion": "2026.11.18.1",
+          "toVersion": "2026.12.06.1",
+          "summary": "Release 2026.12.06.1 of @jeremy/mere-dev switches delivery from commit-derived pull-request bodies to a structured subject and rationale, with build and smoke evidence moved to check metadata. The commitMessage and body inputs are removed or made optional across the change, bump, and rebuild workflows.",
+          "registryUrl": "https://swamp-club.com/extensions/@jeremy/mere-dev",
+          "repository": "https://github.com/jhuntwork/swamp-extensions"
+        },
+        {
+          "name": "@jeremy/mere-pm-dev",
+          "family": false,
+          "fromVersion": "2026.11.18.2",
+          "toVersion": "2026.12.06.1",
+          "summary": "The extension moves its delivery workflow from a required commit message and optional body to a single optional rationale field, and the pull-request body is no longer derived from the commit message.",
+          "registryUrl": "https://swamp-club.com/extensions/@jeremy/mere-pm-dev",
+          "repository": "https://github.com/jhuntwork/swamp-extensions"
+        },
+        {
+          "name": "@magistr/swamp-watch",
+          "family": false,
+          "fromVersion": "2026.10.25.10",
+          "toVersion": "2026.11.06.1",
+          "summary": "Release 2026.11.06.1 adds per-workflow pause detection to scan: paused schedules now emit `swamp_workflow_paused` and `swamp_watch_pause_read_ok` metrics, so they stop paging as stale, and optional `pauseServer`/`pauseToken` arguments let pauses be read from a serve instance.",
+          "registryUrl": "https://swamp-club.com/extensions/@magistr/swamp-watch",
+          "repository": "https://github.com/umag/swamp-workspace"
+        },
+        {
+          "name": "@mccormick/helios",
+          "family": false,
+          "fromVersion": "2026.08.09.1",
+          "toVersion": "2026.12.03.1",
+          "summary": "Version 2026.12.03.1 of @mccormick/helios adds a new `pxe` model for a local dnsmasq/iPXE netboot server to install Helios from the official ISO, plus `packageUpdate` (IPS preview or apply) and `reboot` methods on the host model.",
+          "registryUrl": "https://swamp-club.com/extensions/@mccormick/helios",
+          "repository": "https://github.com/mccormickt/swamp-extensions"
+        },
+        {
+          "name": "@mccormick/unifi",
+          "family": false,
+          "fromVersion": "2026.06.09.1",
+          "toVersion": "2026.12.03.1",
+          "summary": "The @mccormick/unifi extension, now at version 2026.12.03.1, adds DHCP Network Boot (PXE) read and set methods, a diagnostics method for read-only port and client data, and a legacy site API path with an optional insecure-TLS transport flag.",
+          "registryUrl": "https://swamp-club.com/extensions/@mccormick/unifi",
+          "repository": "https://github.com/mccormickt/swamp-extensions"
+        },
+        {
+          "name": "@puddleworks/aerospace",
+          "family": false,
+          "fromVersion": "2026.11.27.1",
+          "toVersion": "2026.11.30.2",
+          "summary": "The @puddleworks/aerospace extension moved from version 2026.11.27.1 to 2026.11.30.2, adding a move method that retargets a workspace's app rules and optionally moves open windows, plus four recipe workflows (list, add, remove, move) and a summary field on change data.",
+          "registryUrl": "https://swamp-club.com/extensions/@puddleworks/aerospace",
+          "repository": "https://github.com/puddle-works/aerospace"
+        },
+        {
+          "name": "@puddleworks/capture",
+          "family": false,
+          "fromVersion": "2026.11.27.4",
+          "toVersion": "2026.12.06.1",
+          "summary": "Capture 2026.11.27.4 moved to 2026.12.06.1, with three new \"latest requests\" workflows (draft, discussing, agreed) added. The manifest also gained a risk and size option on specs, acceptance-test support for app-kind specs, and registry search when logging requests.",
+          "registryUrl": "https://swamp-club.com/extensions/@puddleworks/capture",
+          "repository": "https://github.com/puddle-works/puddleworks-capture"
+        },
+        {
+          "name": "@puddleworks/harvester",
+          "family": false,
+          "fromVersion": "2026.11.13.1",
+          "toVersion": "2026.12.04.1",
+          "summary": "Version 2026.11.13.1 moved to 2026.12.04.1 with a new \"retired\" outcome, a required pair of source and adopting teams, and a consent handshake (each party's agreement to the trial and adoption terms, recorded and reset when terms change).",
+          "registryUrl": "https://swamp-club.com/extensions/@puddleworks/harvester",
+          "repository": "https://github.com/puddle-works/harvester"
+        },
+        {
+          "name": "@puddleworks/puddleworks-factory",
+          "family": false,
+          "fromVersion": "2026.11.23.1",
+          "toVersion": "2026.12.04.2",
+          "summary": "Puddleworks Factory moves from 2026.11.23.1 to 2026.12.04.2 and adds an app definition contract that lists each app's settings and checks them against its type before publishing.",
+          "registryUrl": "https://swamp-club.com/extensions/@puddleworks/puddleworks-factory",
+          "repository": "https://github.com/puddle-works/puddleworks-factory"
+        },
+        {
+          "name": "@sntxrr/apple-container",
+          "family": false,
+          "fromVersion": "2026.11.24.1",
+          "toVersion": "2026.11.30.2",
+          "summary": "Version 2026.11.30.2 of @sntxrr/apple-container (from 2026.11.24.1) streams and caps CLI output at 16 MiB per stream, with `exec` and `logs` storing up to 64 KiB and marking `truncated` when cut.",
+          "registryUrl": "https://swamp-club.com/extensions/@sntxrr/apple-container",
+          "repository": "https://github.com/sntxrr/swamp-apple-container"
+        },
+        {
+          "name": "@sntxrr/traefik",
+          "family": false,
+          "fromVersion": "2026.11.10.1",
+          "toVersion": "2026.12.01.1",
+          "summary": "Version 2026.12.01.1 adds a loopback-aware check for whether Traefik's insecure API is published, and makes bumps rewrite a plugins manifest in the same commit, refusing to proceed if the existing manifest is already stale. It also adds a blob-fetching helper and an upgrade entry for the new version.",
+          "registryUrl": "https://swamp-club.com/extensions/@sntxrr/traefik",
+          "repository": "https://github.com/sntxrr/swamp-traefik"
+        },
+        {
+          "name": "@swamp/aws",
+          "family": true,
+          "fromVersion": null,
+          "toVersion": null,
+          "summary": "Across this family of 13 AWS extensions, the changes are updates and additions to release notes only, covering components like bedrockagentcore's payment connector and policy engine, cloudwatch's new experiment resource, ec2 instance handling, ecr's new public premium repository, and networkfirewall rule groups.",
+          "registryUrl": null,
+          "repository": null,
+          "members": [
+            {
+              "name": "@swamp/aws/bedrockagentcore",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/bedrockagentcore"
+            },
+            {
+              "name": "@swamp/aws/cloudwatch",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/cloudwatch"
+            },
+            {
+              "name": "@swamp/aws/cognito",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/cognito"
+            },
+            {
+              "name": "@swamp/aws/connect",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/connect"
+            },
+            {
+              "name": "@swamp/aws/ec2",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/ec2"
+            },
+            {
+              "name": "@swamp/aws/ecr",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/ecr"
+            },
+            {
+              "name": "@swamp/aws/elasticloadbalancingproxy",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/elasticloadbalancingproxy"
+            },
+            {
+              "name": "@swamp/aws/logs",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/logs"
+            },
+            {
+              "name": "@swamp/aws/networkfirewall",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/networkfirewall"
+            },
+            {
+              "name": "@swamp/aws/networkmanager",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/networkmanager"
+            },
+            {
+              "name": "@swamp/aws/redshiftserverless",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/redshiftserverless"
+            },
+            {
+              "name": "@swamp/aws/s3",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/s3"
+            },
+            {
+              "name": "@swamp/aws/s3tables",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/s3tables"
+            }
+          ]
+        },
+        {
+          "name": "@swamp/cloudflare",
+          "family": true,
+          "fromVersion": null,
+          "toVersion": null,
+          "summary": "Summary withheld: the generated text failed validation.",
+          "registryUrl": null,
+          "repository": null,
+          "members": [
+            {
+              "name": "@swamp/cloudflare/containers",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/cloudflare/containers"
+            },
+            {
+              "name": "@swamp/cloudflare/devices",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/cloudflare/devices"
+            },
+            {
+              "name": "@swamp/cloudflare/load-balancing",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/cloudflare/load-balancing"
+            },
+            {
+              "name": "@swamp/cloudflare/queues",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/cloudflare/queues"
+            },
+            {
+              "name": "@swamp/cloudflare/spectrum",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/cloudflare/spectrum"
+            },
+            {
+              "name": "@swamp/cloudflare/workflows",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/cloudflare/workflows"
+            }
+          ]
+        },
+        {
+          "name": "@swamp/cve",
+          "family": true,
+          "fromVersion": null,
+          "toVersion": null,
+          "summary": "The three extensions are CVE detection and mitigation tools, and their updates are substantive.",
+          "registryUrl": null,
+          "repository": null,
+          "members": [
+            {
+              "name": "@swamp/cve/dirtyfrag",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/cve/dirtyfrag"
+            },
+            {
+              "name": "@swamp/cve/emudhra",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/cve/emudhra"
+            },
+            {
+              "name": "@swamp/cve/http2shell",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/cve/http2shell"
+            }
+          ]
+        },
+        {
+          "name": "@swamp/digitalocean",
+          "family": false,
+          "fromVersion": "2026.11.28.1",
+          "toVersion": "2026.12.05.1",
+          "summary": "The @swamp/digitalocean extension moves from 2026.11.28.1 to 2026.12.05.1, adding two new models for DigitalOcean insight log export destinations and policies. It also updates the sandbox and microvm models, and the manifest now registers the new files.",
+          "registryUrl": "https://swamp-club.com/extensions/@swamp/digitalocean",
+          "repository": "https://github.com/swamp-club/swamp-extensions"
+        },
+        {
+          "name": "@swamp/gcp",
+          "family": true,
+          "fromVersion": null,
+          "toVersion": null,
+          "summary": "Summary withheld: the generated text failed validation.",
+          "registryUrl": null,
+          "repository": null,
+          "members": [
+            {
+              "name": "@swamp/gcp/agentidentity",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/gcp/agentidentity"
+            },
+            {
+              "name": "@swamp/gcp/aiplatform",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/gcp/aiplatform"
+            },
+            {
+              "name": "@swamp/gcp/batch",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/gcp/batch"
+            },
+            {
+              "name": "@swamp/gcp/beyondcorp",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/gcp/beyondcorp"
+            },
+            {
+              "name": "@swamp/gcp/bigqueryreservation",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/gcp/bigqueryreservation"
+            },
+            {
+              "name": "@swamp/gcp/chat",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/gcp/chat"
+            },
+            {
+              "name": "@swamp/gcp/cloudbilling",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/gcp/cloudbilling"
+            },
+            {
+              "name": "@swamp/gcp/composer",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/gcp/composer"
+            },
+            {
+              "name": "@swamp/gcp/compute",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/gcp/compute"
+            },
+            {
+              "name": "@swamp/gcp/connectors",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/gcp/connectors"
+            },
+            {
+              "name": "@swamp/gcp/dataplex",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/gcp/dataplex"
+            },
+            {
+              "name": "@swamp/gcp/deploymentmanager",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/gcp/deploymentmanager"
+            },
+            {
+              "name": "@swamp/gcp/discoveryengine",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/gcp/discoveryengine"
+            },
+            {
+              "name": "@swamp/gcp/drive",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/gcp/drive"
+            },
+            {
+              "name": "@swamp/gcp/firebaseappcheck",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/gcp/firebaseappcheck"
+            },
+            {
+              "name": "@swamp/gcp/integrations",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/gcp/integrations"
+            },
+            {
+              "name": "@swamp/gcp/networkmanagement",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/gcp/networkmanagement"
+            },
+            {
+              "name": "@swamp/gcp/networkservices",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/gcp/networkservices"
+            },
+            {
+              "name": "@swamp/gcp/notebooks",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/gcp/notebooks"
+            },
+            {
+              "name": "@swamp/gcp/run",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/gcp/run"
+            },
+            {
+              "name": "@swamp/gcp/securitycenter",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/gcp/securitycenter"
+            },
+            {
+              "name": "@swamp/gcp/sheets",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/gcp/sheets"
+            },
+            {
+              "name": "@swamp/gcp/spanner",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/gcp/spanner"
+            },
+            {
+              "name": "@swamp/gcp/vmmigration",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/gcp/vmmigration"
+            },
+            {
+              "name": "@swamp/gcp/youtube",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/gcp/youtube"
+            }
+          ]
+        },
+        {
+          "name": "@swamp/stagecraft",
+          "family": false,
+          "fromVersion": "2026.11.24.1",
+          "toVersion": "2026.12.01.1",
+          "summary": "Version bump from 2026.11.24.1 to 2026.12.01.1, with changes to how dispatch usage is tracked and reported. A partial dispatch is now labelled \"usage still to come\" rather than \"ended\", and usage can be recorded after a product is written, with updated documentation and a regenerated build digest.",
+          "registryUrl": "https://swamp-club.com/extensions/@swamp/stagecraft",
+          "repository": "https://github.com/swamp-club/swamp-extensions"
+        }
+      ]
+    },
+    {
+      "section": "removed",
+      "title": "Removed from the registry",
+      "count": 4,
+      "items": [
+        {
+          "name": "@john/axiom",
+          "family": false,
+          "fromVersion": "2026.05.26.1",
+          "toVersion": null,
+          "summary": "No longer listed in the registry.",
+          "registryUrl": null,
+          "repository": null
+        },
+        {
+          "name": "@john/k8s",
+          "family": false,
+          "fromVersion": "2026.04.29.5",
+          "toVersion": null,
+          "summary": "No longer listed in the registry.",
+          "registryUrl": null,
+          "repository": null
+        },
+        {
+          "name": "@john/tailscale",
+          "family": false,
+          "fromVersion": "2026.03.02.1",
+          "toVersion": null,
+          "summary": "No longer listed in the registry.",
+          "registryUrl": null,
+          "repository": null
+        },
+        {
+          "name": "@john/tensorlake",
+          "family": false,
+          "fromVersion": "2026.03.27.1",
+          "toVersion": null,
+          "summary": "No longer listed in the registry.",
+          "registryUrl": null,
+          "repository": null
+        }
+      ]
+    },
+    {
+      "section": "minor",
+      "title": "Minor updates",
+      "count": 21,
+      "items": []
+    }
+  ],
+  "swampWeekly": {
+    "available": true,
+    "items": [
+      {
+        "date": "2026-11-30",
+        "title": "Swamp Weekly",
+        "host": "Seth",
+        "url": "https://youtu.be/rox2LHRMpSk",
+        "stories": [
+          {
+            "title": "Join your serves to a hub",
+            "summary": "Serve federation is in preview. Connect several swamp serves to a serve hub and see them all from one dashboard, with each serve's check-ins, health and configuration. More fleet management is on the way.",
+            "inProgress": false
+          },
+          {
+            "title": "Big outputs, no more crashes",
+            "summary": "A very large query or run result could crash swamp serve. Serve now detects oversized data and tells you how to fix it. A bug that sometimes stored shell output twice is fixed too.",
+            "inProgress": false
+          },
+          {
+            "title": "stagecraft: easier to drive and write",
+            "summary": "Starting a work item and publishing its results are now single operations, so agents take fewer steps to move work through a factory. A stage's prompts and skills can live as separate files in your repo rather than one big YAML, and the studio can be themed with your team's colours and fonts.",
+            "inProgress": false
+          },
+          {
+            "title": "Guards explain their skips",
+            "summary": "When a workflow guard skips a step, the run history now records the guard and its result, so a skip is no longer invisible.",
+            "inProgress": false
+          },
+          {
+            "title": "Data queries look inside lists",
+            "summary": "Data queries in swamp serve can now search inside lists and pull out matching items, which makes new kinds of queries possible.",
+            "inProgress": false
+          },
+          {
+            "title": "cfgmgmt: rule order and Docker flags",
+            "summary": "The config management extension can place firewall rules where you want them instead of only appending them. Container management accepts an init process and extra run flags.",
+            "inProgress": false
+          }
+        ]
+      },
+      {
+        "date": "2026-12-04",
+        "title": "Swamp Weekly",
+        "host": "Seth",
+        "url": "https://youtu.be/ssH_tAoW8Q4",
+        "stories": [
+          {
+            "title": "Swamp serve MCP: run workflows from chat",
+            "summary": "swamp serve now speaks MCP. Desktop apps and chat web apps can connect to it and run workflows from a conversation, so people without a coding harness can use them too.",
+            "inProgress": false
+          },
+          {
+            "title": "Search behaviors across workspaces",
+            "summary": "One search finds a behavior across every swamp repo and workspace on your machine. It is part of ongoing work to make many workspaces easier to manage.",
+            "inProgress": false
+          },
+          {
+            "title": "Swamp apps can record and play audio",
+            "summary": "Swamp apps, the user interfaces that run inside swamp serve, can now record and play audio.",
+            "inProgress": false
+          },
+          {
+            "title": "Two-factor sign-in on swamp-club",
+            "summary": "If you sign in to swamp-club.com with a password, you can now turn on two-factor authentication from your profile, and the team recommends doing so.",
+            "inProgress": false
+          },
+          {
+            "title": "Datastore v3: faster HA member joins",
+            "summary": "Datastore v3 is close to shipping. This week, a member joining a high-availability datastore went from taking minutes to seconds.",
+            "inProgress": true
+          }
+        ]
+      }
+    ]
+  },
+  "podcast": {
+    "available": true,
+    "items": [
+      {
+        "title": "November 30th, 2026 — AI Frontiers",
+        "episodeNumber": 18,
+        "date": "2026-11-30",
+        "url": "https://swamp-club.com/podcast/2026-11-30",
+        "description": "Episode 18 of AI Frontiers with Zack Hamm. Industry experts run down all the AI news for engineers. Adam Jacob, Paul Stack, and Nick Stinemates are joined…",
+        "videoUrl": "https://www.youtube.com/watch?v=rylDjkwzGkM"
+      }
+    ]
+  },
+  "feed": {
+    "available": true,
+    "items": [
+      {
+        "title": "Swampcraft: My videos live in a bucket now (and one of them uploaded itself)",
+        "url": "https://swamp-club.com/feed/p/47b3df87-059f-4609-88e8-45de80694c31",
+        "author": "sntxrr",
+        "publishedAt": "2026-12-04T21:53:12.000Z",
+        "summary": "I've been making short screen recordings of swamp doing things, like deploying to production from a Stream Deck or running a swamp serve worker in an Apple container. They're small, a few megabytes each, and I wanted a link for each one that I could paste anywhere and that would"
+      }
+    ]
+  }
+}
