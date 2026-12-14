@@ -1,0 +1,2501 @@
+{
+  "schemaVersion": 1,
+  "title": "Last Week in Swamp Club: week of Dec 7 – Dec 13, 2026",
+  "slug": "2026-12-07",
+  "url": "https://lastweekinswamp.club/issues/2026-12-07.html",
+  "window": {
+    "start": "2026-12-07T08:00:00.000Z",
+    "end": "2026-12-14T08:00:00.000Z",
+    "firstDay": "2026-12-07",
+    "lastDay": "2026-12-13"
+  },
+  "generatedAt": "2026-12-14T17:12:51.619Z",
+  "previous": {
+    "slug": "2026-11-30",
+    "url": "https://lastweekinswamp.club/issues/2026-11-30.json"
+  },
+  "counts": {
+    "new": 63,
+    "updated": 383,
+    "prerelease": 6,
+    "yanked": 0,
+    "removed": 0,
+    "minor": 29
+  },
+  "disclaimer": "Generated automatically from public swamp registry data. Summaries are machine-written descriptions of each change, not reviews, and can be wrong; the registry and the extension's source are authoritative. Authors can leave the digest by adding the `no-digest` label to their extension.",
+  "sections": [
+    {
+      "section": "new",
+      "title": "New extensions",
+      "count": 63,
+      "items": [
+        {
+          "name": "@dodgy-cloud/aws-region-scan",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.13.3",
+          "summary": "A new extension, @dodgy-cloud/aws-region-scan, was released as its first version, 2026.12.13.3. It finds the AWS regions that an account actually uses.",
+          "registryUrl": "https://swamp-club.com/extensions/@dodgy-cloud/aws-region-scan",
+          "repository": "https://github.com/tgmux/swamp-aws-region-discovery"
+        },
+        {
+          "name": "@dodgy-cloud/aws-resource-inventory",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.13.1",
+          "summary": "A new extension, @dodgy-cloud/aws-resource-inventory, makes its first release (version 2026.12.13.1). It inventories every resource in an AWS account across all enabled regions and stores the results in Postgres.",
+          "registryUrl": "https://swamp-club.com/extensions/@dodgy-cloud/aws-resource-inventory",
+          "repository": "https://github.com/tgmux/swamp-aws-resource-inventory"
+        },
+        {
+          "name": "@dodgy-cloud/mattermost",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.13.1",
+          "summary": "Initial release of the Mattermost extension, which manages a Mattermost server via its v4 REST API. It covers users, teams, channels and memberships, server configuration, and system health checks.",
+          "registryUrl": "https://swamp-club.com/extensions/@dodgy-cloud/mattermost",
+          "repository": "https://github.com/tgmux/swamp-mattermost"
+        },
+        {
+          "name": "@dodgy-cloud/oci-object-storage",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.13.1",
+          "summary": "A new extension, @dodgy-cloud/oci-object-storage, is its first release (version 2026.12.13.1). It manages OCI Object Storage through the official OCI SDK, covering buckets, lifecycle and retention rules, and objects, including server-side copy across buckets and regions.",
+          "registryUrl": "https://swamp-club.com/extensions/@dodgy-cloud/oci-object-storage",
+          "repository": "https://github.com/tgmux/swamp-oci-object-storage"
+        },
+        {
+          "name": "@dodgy-cloud/oci-object-storage-datastore",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.13.1",
+          "summary": "A new extension, @dodgy-cloud/oci-object-storage-datastore, first released as version 2026.12.13.1, lets swamp store its runtime data in an Oracle Cloud Infrastructure Object Storage bucket via the native Object Storage API, with local cache synchronization.",
+          "registryUrl": "https://swamp-club.com/extensions/@dodgy-cloud/oci-object-storage-datastore",
+          "repository": "https://github.com/tgmux/swamp-oci-object-storage-datastore"
+        },
+        {
+          "name": "@dodgy-cloud/oci-region-scan",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.13.1",
+          "summary": "A new extension, @dodgy-cloud/oci-region-scan, makes its first release at version 2026.12.13.1, described as finding the OCI regions a tenancy actually uses. The registry diff shows only an initial release, with no further detail about its code or behavior.",
+          "registryUrl": "https://swamp-club.com/extensions/@dodgy-cloud/oci-region-scan",
+          "repository": "https://github.com/tgmux/swamp-oci-region-discovery"
+        },
+        {
+          "name": "@dodgy-cloud/oci-resource-inventory",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.13.1",
+          "summary": "A new extension, @dodgy-cloud/oci-resource-inventory, was released as its first version, 2026.12.13.1. It inventories every resource in an OCI tenancy across all subscribed regions and compartments and writes the results into Postgres.",
+          "registryUrl": "https://swamp-club.com/extensions/@dodgy-cloud/oci-resource-inventory",
+          "repository": "https://github.com/tgmux/swamp-oci-resource-discovery"
+        },
+        {
+          "name": "@dodgy-cloud/rabbitmq",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.13.1",
+          "summary": "A new extension, @dodgy-cloud/rabbitmq, was first released as version 2026.12.13.1. It manages a RabbitMQ broker through its management HTTP API.",
+          "registryUrl": "https://swamp-club.com/extensions/@dodgy-cloud/rabbitmq",
+          "repository": "https://github.com/tgmux/swamp-rabbitmq"
+        },
+        {
+          "name": "@figy/pi-agent",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.14.1",
+          "summary": "A new extension, @figy/pi-agent, first released as version 2026.12.14.1, keeps pi configurations in sync across machines by installing and upgrading pi through @svendowideit/pi-agent, syncing the theme, and merging the models and providers configured on any machine in the fleet.",
+          "registryUrl": "https://swamp-club.com/extensions/@figy/pi-agent",
+          "repository": "https://github.com/svendowideit/swamp-extensions"
+        },
+        {
+          "name": "@jamesakeech/counter-strike-2",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.10.1",
+          "summary": "Adds a new extension, @jamesakeech/counter-strike-2, as a first release at version 2026.12.10.1. It reads Counter-Strike 2 stats from the Steam Web API, including current players, achievement rates, operation map playtime, matchmaking status, and a public profile's lifetime stats.",
+          "registryUrl": "https://swamp-club.com/extensions/@jamesakeech/counter-strike-2",
+          "repository": "https://github.com/jimmykeech/swamp-extensions"
+        },
+        {
+          "name": "@jamesakeech/dawn-of-war",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.10.1",
+          "summary": "This is a new extension, first released as version 2026.12.10.1. It reads Warhammer 40,000: Dawn of War multiplayer leaderboards from Relic's public community API for the dow1 title.",
+          "registryUrl": "https://swamp-club.com/extensions/@jamesakeech/dawn-of-war",
+          "repository": "https://github.com/jimmykeech/swamp-extensions"
+        },
+        {
+          "name": "@jamesakeech/dawn-of-war-2",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.10.1",
+          "summary": "A new extension, @jamesakeech/dawn-of-war-2, was added at version 2026.12.10.1. It reads Warhammer 40,000: Dawn of War II multiplayer leaderboards from Relic's public community API.",
+          "registryUrl": "https://swamp-club.com/extensions/@jamesakeech/dawn-of-war-2",
+          "repository": "https://github.com/jimmykeech/swamp-extensions"
+        },
+        {
+          "name": "@jamesakeech/dawn-of-war-2-chaos-rising",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.10.1",
+          "summary": "A first release of the @jamesakeech/dawn-of-war-2-chaos-rising extension, version 2026.12.10.1, which reads Warhammer 40,000: Dawn of War II – Chaos Rising multiplayer leaderboards from Relic's public community API. The registry diff shows this is an initial release with no earlier version to compare against.",
+          "registryUrl": "https://swamp-club.com/extensions/@jamesakeech/dawn-of-war-2-chaos-rising",
+          "repository": "https://github.com/jimmykeech/swamp-extensions"
+        },
+        {
+          "name": "@jamesakeech/dawn-of-war-2-retribution",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.10.1",
+          "summary": "A new extension, @jamesakeech/dawn-of-war-2-retribution, first released as version 2026.12.10.1, reads multiplayer leaderboards for Warhammer 40,000: Dawn of War II — Retribution from Relic's public community API. It is an initial release with no prior version to compare against.",
+          "registryUrl": "https://swamp-club.com/extensions/@jamesakeech/dawn-of-war-2-retribution",
+          "repository": "https://github.com/jimmykeech/swamp-extensions"
+        },
+        {
+          "name": "@jamesakeech/dawn-of-war-dark-crusade",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.10.1",
+          "summary": "Initial release of the Dawn of War: Dark Crusade extension (version 2026.12.10.1), which reads multiplayer leaderboards from Relic's public community API for the dow1dc title.",
+          "registryUrl": "https://swamp-club.com/extensions/@jamesakeech/dawn-of-war-dark-crusade",
+          "repository": "https://github.com/jimmykeech/swamp-extensions"
+        },
+        {
+          "name": "@jamesakeech/dawn-of-war-definitive-edition",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.10.1",
+          "summary": "A new extension, @jamesakeech/dawn-of-war-definitive-edition, makes its first release, version 2026.12.10.1. It reads Warhammer 40,000: Dawn of War Definitive Edition multiplayer leaderboards from Relic's public community API.",
+          "registryUrl": "https://swamp-club.com/extensions/@jamesakeech/dawn-of-war-definitive-edition",
+          "repository": "https://github.com/jimmykeech/swamp-extensions"
+        },
+        {
+          "name": "@jamesakeech/dawn-of-war-soulstorm",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.10.1",
+          "summary": "A new extension, @jamesakeech/dawn-of-war-soulstorm, first released as version 2026.12.10.1, reads Warhammer 40,000: Dawn of War Soulstorm multiplayer leaderboards from Relic's public community API. The registry diff shows only an initial release with no earlier versions to compare against.",
+          "registryUrl": "https://swamp-club.com/extensions/@jamesakeech/dawn-of-war-soulstorm",
+          "repository": "https://github.com/jimmykeech/swamp-extensions"
+        },
+        {
+          "name": "@jamesakeech/dawn-of-war-winter-assault",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.10.1",
+          "summary": "Adds the first release of an extension that reads multiplayer leaderboards for Warhammer 40,000: Dawn of War — Winter Assault from Relic's public community API, published as version 2026.12.10.1.",
+          "registryUrl": "https://swamp-club.com/extensions/@jamesakeech/dawn-of-war-winter-assault",
+          "repository": "https://github.com/jimmykeech/swamp-extensions"
+        },
+        {
+          "name": "@jamesakeech/deadlock",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.10.1",
+          "summary": "The @jamesakeech/deadlock extension is a first release, version 2026.12.10.1, that reads Deadlock player stats, recent matches, leaderboards, and population stats from the community Deadlock API. It adds read-only access to that data.",
+          "registryUrl": "https://swamp-club.com/extensions/@jamesakeech/deadlock",
+          "repository": "https://github.com/jimmykeech/swamp-extensions"
+        },
+        {
+          "name": "@jamesakeech/dota-2",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.10.1",
+          "summary": "The @jamesakeech/dota-2 extension is a new first release (version 2026.12.10.1) that reads Dota 2 player stats from OpenDota, including rank, MMR, win rate, matches, heroes, and peers. It also reports the live Dota 2 player count from Steam.",
+          "registryUrl": "https://swamp-club.com/extensions/@jamesakeech/dota-2",
+          "repository": "https://github.com/jimmykeech/swamp-extensions"
+        },
+        {
+          "name": "@jamesakeech/grimmory-library",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.08.1",
+          "summary": "A first release of @jamesakeech/grimmory-library, version 2026.12.08.1, adds an extension that queries a self-hosted Grimmory library. The registry diff shows an initial release with no earlier version to compare against.",
+          "registryUrl": "https://swamp-club.com/extensions/@jamesakeech/grimmory-library",
+          "repository": "https://github.com/jimmykeech/swamp-extensions"
+        },
+        {
+          "name": "@jamesakeech/sparkyfitness",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.08.1",
+          "summary": "The @jamesakeech/sparkyfitness extension is a new initial release, version 2026.12.08.1, that lets users log and query a self-hosted SparkyFitness diary.",
+          "registryUrl": "https://swamp-club.com/extensions/@jamesakeech/sparkyfitness",
+          "repository": "https://github.com/jimmykeech/swamp-extensions"
+        },
+        {
+          "name": "@jeremy/mere-evidence-delivery",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.11.1",
+          "summary": "This new extension, @jeremy/mere-evidence-delivery, is a first release at version 2026.12.11.1 that delivers a committed Mere Linux recipe candidate with signed lifecycle evidence, bumps a recipe and delivers it, or publishes and notifies using an existing proof without rebuilding.",
+          "registryUrl": "https://swamp-club.com/extensions/@jeremy/mere-evidence-delivery",
+          "repository": "https://github.com/jhuntwork/swamp-extensions"
+        },
+        {
+          "name": "@jeremy/mere-pins",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.09.1",
+          "summary": "The @jeremy/mere-pins extension is a first release, version 2026.12.09.1, that reports which Mere release swamp behaviors use. It can approve a new Mere release for tracking behaviors, but only after a canary recipe validates and builds with that release.",
+          "registryUrl": "https://swamp-club.com/extensions/@jeremy/mere-pins",
+          "repository": "https://github.com/jhuntwork/swamp-extensions"
+        },
+        {
+          "name": "@jpisgeek/fleet-command",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.08.1",
+          "summary": "Fleet Command is a new extension from its first release, version 2026.12.08.1. It provides one read-only page that shows what needs attention across your Swamp.",
+          "registryUrl": "https://swamp-club.com/extensions/@jpisgeek/fleet-command",
+          "repository": "https://github.com/jpisgeek/slog-bog/tree/main/fleet-command"
+        },
+        {
+          "name": "@jpisgeek/host-health",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.13.1",
+          "summary": "Host Health is a new extension that records small, bounded health observations about the host it runs on. This is its first release, with versions 2026.12.08.1, 2026.12.12.1 and 2026.12.13.1 in this window.",
+          "registryUrl": "https://swamp-club.com/extensions/@jpisgeek/host-health",
+          "repository": "https://github.com/jpisgeek/slog-bog/tree/main/host-health"
+        },
+        {
+          "name": "@jpisgeek/quest-board",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.12.1",
+          "summary": "Quest Board is a new extension, first released as version 2026.12.12.1, that shows one Swamp Club user's standing across the four public leaderboards: all time, this week, today, and streaks.",
+          "registryUrl": "https://swamp-club.com/extensions/@jpisgeek/quest-board",
+          "repository": "https://github.com/jpisgeek/slog-bog/tree/main/quest-board"
+        },
+        {
+          "name": "@jpisgeek/reachy-mini",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.12.2",
+          "summary": "A new registry extension, @jpisgeek/reachy-mini, lets users read the status of a Reachy Mini robot through its local daemon's HTTP API and includes write methods (wake up, sleep, play allowlisted moves, stop moves, set motor mode) that are off by default.",
+          "registryUrl": "https://swamp-club.com/extensions/@jpisgeek/reachy-mini",
+          "repository": "https://github.com/jpisgeek/slog-bog/tree/main/reachy-mini"
+        },
+        {
+          "name": "@magistr/jepsen",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.11.1",
+          "summary": "The @magistr/jepsen extension is a first release that sets up and runs the Jepsen distributed-systems safety toolkit from swamp, including toolchain installation, Elle and Knossos history checking, and cluster-based test suites.",
+          "registryUrl": "https://swamp-club.com/extensions/@magistr/jepsen",
+          "repository": "https://github.com/umag/swamp-workspace"
+        },
+        {
+          "name": "@magistr/sbom",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.12.3",
+          "summary": "The @magistr/sbom extension is a first release, now at version 2026.12.12.3, that builds full software bills of materials and vulnerability reports for container images, directories, git repositories, registry packages, and Debian/Ubuntu hosts over SSH.",
+          "registryUrl": "https://swamp-club.com/extensions/@magistr/sbom",
+          "repository": "https://github.com/umag/swamp-workspace"
+        },
+        {
+          "name": "@owonwo/readability-pass",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.11.1",
+          "summary": "This new extension runs a second agent pass on a bead's open pull request, applying the improve-readability skill to the source files changed by the work run and pushing one refactor commit to the same branch. It is an initial release, version 2026.12.11.1.",
+          "registryUrl": "https://swamp-club.com/extensions/@owonwo/readability-pass",
+          "repository": null
+        },
+        {
+          "name": "@owonwo/repo-doctor",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.11.1",
+          "summary": "Swamp health sweep for beads repositories that reaps stale runs, prunes worktrees, classifies failures, and deletes branches and agent sessions tied to merged or closed bead pull requests. This is the initial release, version 2026.12.11.1.",
+          "registryUrl": "https://swamp-club.com/extensions/@owonwo/repo-doctor",
+          "repository": null
+        },
+        {
+          "name": "@owonwo/serve-gate",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.10.1",
+          "summary": "Initial release of the serve-gate extension, which decides manual_approval gates and dispatches workflows through swamp serve's action API. Version 2026.12.10.1 is the first published version.",
+          "registryUrl": "https://swamp-club.com/extensions/@owonwo/serve-gate",
+          "repository": null
+        },
+        {
+          "name": "@puddleworks/ami-lineage",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.07.1",
+          "summary": "Adds the first release of the ami-lineage extension (version 2026.12.07.1), which takes one AMI in one region and lists its parent images back to the base image, child first, noting where and why the chain stops.",
+          "registryUrl": "https://swamp-club.com/extensions/@puddleworks/ami-lineage",
+          "repository": null
+        },
+        {
+          "name": "@puddleworks/amp-box",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.09.1",
+          "summary": "Initial release of @puddleworks/amp-box (version 2026.12.09.1) that reports the status, deployments, deployed commit, and projected 30-day cost of Amp Boxes. It can also deploy to a named box or deployment, restart its services, or stop it, then read back the result.",
+          "registryUrl": "https://swamp-club.com/extensions/@puddleworks/amp-box",
+          "repository": null
+        },
+        {
+          "name": "@puddleworks/branch-check",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.11.1",
+          "summary": "A new extension, @puddleworks/branch-check, makes its first release in version 2026.12.11.1.",
+          "registryUrl": "https://swamp-club.com/extensions/@puddleworks/branch-check",
+          "repository": null
+        },
+        {
+          "name": "@puddleworks/capture-spec",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.10.1",
+          "summary": "Adds the first release of @puddleworks/capture-spec (version 2026.12.10.1), which answers a Capture request number with its agreed specification version and hash, who agreed to it and when, and whether each configured copy of the spec still matches.",
+          "registryUrl": "https://swamp-club.com/extensions/@puddleworks/capture-spec",
+          "repository": null
+        },
+        {
+          "name": "@puddleworks/ci-coverage-check",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.13.1",
+          "summary": "A new extension, @puddleworks/ci-coverage-check, was published in its first release (2026.12.13.1). For one GitHub repo, it reports which of typecheck, fmt, lint, test, and a swamp command appear in the repo's pull-request workflows and which are missing.",
+          "registryUrl": "https://swamp-club.com/extensions/@puddleworks/ci-coverage-check",
+          "repository": null
+        },
+        {
+          "name": "@puddleworks/claude-auth-check",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.10.1",
+          "summary": "Adds a new extension, @puddleworks/claude-auth-check, first released as version 2026.12.10.1. It reports whether the claude CLI is installed, its version, and whether and how it is signed in, without showing any credential, with an optional one-word live prompt.",
+          "registryUrl": "https://swamp-club.com/extensions/@puddleworks/claude-auth-check",
+          "repository": null
+        },
+        {
+          "name": "@puddleworks/github-pr-merge",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.10.1",
+          "summary": "A new extension, @puddleworks/github-pr-merge, has been added at version 2026.12.10.1 as its first release. It reports whether a GitHub pull request is ready to merge and, only when asked, retargets a stacked pull request and merges it pinned to its head commit, either alone or as an ordered train.",
+          "registryUrl": "https://swamp-club.com/extensions/@puddleworks/github-pr-merge",
+          "repository": null
+        },
+        {
+          "name": "@puddleworks/merge-preflight",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.06.1",
+          "summary": "A new extension, @puddleworks/merge-preflight, was first released as version 2026.12.06.1.",
+          "registryUrl": "https://swamp-club.com/extensions/@puddleworks/merge-preflight",
+          "repository": null
+        },
+        {
+          "name": "@puddleworks/prose-term-lint",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.13.1",
+          "summary": "Initial release of @puddleworks/prose-term-lint, a tool that lists every line in a local repo's Markdown and text files containing a banned term, along with a suggested replacement for each.",
+          "registryUrl": "https://swamp-club.com/extensions/@puddleworks/prose-term-lint",
+          "repository": null
+        },
+        {
+          "name": "@puddleworks/recipe-check",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.08.1",
+          "summary": "This first release of @puddleworks/recipe-check, version 2026.12.08.1, takes one recipe id and sends its agreed and extra phrases through the desk's recipes match. For each phrase, it runs the matching ones in read-only mode and reports whether each phrase passed, without calling a model.",
+          "registryUrl": "https://swamp-club.com/extensions/@puddleworks/recipe-check",
+          "repository": null
+        },
+        {
+          "name": "@puddleworks/registry-version-pin",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.10.1",
+          "summary": "A new extension, @puddleworks/registry-version-pin, was released at version 2026.12.10.1. For one npm or JSR package, it returns the newest version that is not yanked, deprecated, or a prerelease and was published at least N days ago, along with its publish date and the newest overall version if that is more recent.",
+          "registryUrl": "https://swamp-club.com/extensions/@puddleworks/registry-version-pin",
+          "repository": null
+        },
+        {
+          "name": "@puddleworks/serve-env-audit",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.13.1",
+          "summary": "A new extension, @puddleworks/serve-env-audit, was released at version 2026.12.13.1. It names environment variables of a running process, such as swamp serve, that appear to hold secrets, without displaying their values.",
+          "registryUrl": "https://swamp-club.com/extensions/@puddleworks/serve-env-audit",
+          "repository": null
+        },
+        {
+          "name": "@puddleworks/serve-health",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.13.1",
+          "summary": "Adds the serve-health extension, its first release, which reports whether a swamp serve is healthy, down, or crash-looping. It checks the serve's health address and can optionally consult its launchd or systemd service.",
+          "registryUrl": "https://swamp-club.com/extensions/@puddleworks/serve-health",
+          "repository": null
+        },
+        {
+          "name": "@puddleworks/workflow-guardrails-check",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.13.1",
+          "summary": "The new extension @puddleworks/workflow-guardrails-check has its first release, version 2026.12.13.1. It lists the swamp workflows in a local repo that do not declare maxWallClock or maxReruns.",
+          "registryUrl": "https://swamp-club.com/extensions/@puddleworks/workflow-guardrails-check",
+          "repository": null
+        },
+        {
+          "name": "@rogueco/vpn-tunnel",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.10.1",
+          "summary": "Installs @rogueco/vpn-tunnel as a first release at version 2026.12.10.1, letting swamp reach hosts behind an OpenVPN VPN.",
+          "registryUrl": "https://swamp-club.com/extensions/@rogueco/vpn-tunnel",
+          "repository": "https://github.com/rogueco/swamp-extensions"
+        },
+        {
+          "name": "@svendowideit/gb10-stability",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.14.1",
+          "summary": "Initial release of gb10-stability, which mitigates a silent whole-host wedge on GB10 systems tracked as NVIDIA open-gpu-kernel-modules issue 1358. It also relates to the order-9 block starvation behind the NV_ERR_NO_MEMORY allocator failure the extension logs.",
+          "registryUrl": "https://swamp-club.com/extensions/@svendowideit/gb10-stability",
+          "repository": "https://github.com/svendowideit/swamp-extensions"
+        },
+        {
+          "name": "@svendowideit/nvm",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.13.1",
+          "summary": "Installs nvm and keeps exactly the Node.js versions you declare installed and current, with support for Linux, macOS and Windows from a single model. This is the extension's first release, version 2026.12.13.1.",
+          "registryUrl": "https://swamp-club.com/extensions/@svendowideit/nvm",
+          "repository": "https://github.com/svendowideit/swamp-extensions"
+        },
+        {
+          "name": "@svendowideit/pi-agent",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.13.14",
+          "summary": "Installs, updates, and themes the pi coding agent through idempotent commands that run on whichever machine swamp is on. This is the extension's first release, at version 2026.12.13.14.",
+          "registryUrl": "https://swamp-club.com/extensions/@svendowideit/pi-agent",
+          "repository": "https://github.com/svendowideit/swamp-extensions"
+        },
+        {
+          "name": "@swamp/aws/backupexternal",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.11.2",
+          "summary": "The first release of @swamp/aws/backupexternal adds infrastructure models for AWS Backup external resources, covering appliance, appliance_node, resource_provider, and resource_target. It ships as versions 2026.12.11.1 and 2026.12.11.2 in this window.",
+          "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/backupexternal",
+          "repository": "https://github.com/swamp-club/swamp-extensions"
+        },
+        {
+          "name": "@swamp/aws/elasticsearch",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.11.1",
+          "summary": "This is the first release of the AWS Elasticsearch extension, which adds a domain model for provisioning and managing AWS Elasticsearch infrastructure. It is the initial version, released in the 2026.12.11.1 build after an earlier 2026.12.08.1 version in the window.",
+          "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/elasticsearch",
+          "repository": "https://github.com/swamp-club/swamp-extensions"
+        },
+        {
+          "name": "@tagur/aws-sso",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.07.1",
+          "summary": "Adds a new extension, @tagur/aws-sso, first released as version 2026.12.07.1. It provides AWS IAM Identity Center (SSO) setup, login, and profile generation for swamp, with a separate browser profile for each SSO session.",
+          "registryUrl": "https://swamp-club.com/extensions/@tagur/aws-sso",
+          "repository": "https://github.com/tagur87/swamp-extensions"
+        },
+        {
+          "name": "@telecommuting/eve-esi",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.11.1",
+          "summary": "The new @telecommuting/eve-esi extension, first released as version 2026.12.11.1, reads public EVE Online data from CCP's ESI API into swamp data.",
+          "registryUrl": "https://swamp-club.com/extensions/@telecommuting/eve-esi",
+          "repository": "https://github.com/tgmux/swamp-eve-esi"
+        },
+        {
+          "name": "@telecommuting/everef",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.11.2",
+          "summary": "Initial release of the @telecommuting/everef extension, which reads EVE Ref's public EVE Online datasets into swamp data.",
+          "registryUrl": "https://swamp-club.com/extensions/@telecommuting/everef",
+          "repository": "https://github.com/tgmux/swamp-everef"
+        },
+        {
+          "name": "@telecommuting/zkill-r2z2",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.11.1",
+          "summary": "A new swamp extension, @telecommuting/zkill-r2z2, follows zKillboard's R2Z2 live killmail feed and reads its per-day history files into swamp data. It is designed to stay within zKillboard's request limits, with a default rate of 2 requests per second and extra delays after errors.",
+          "registryUrl": "https://swamp-club.com/extensions/@telecommuting/zkill-r2z2",
+          "repository": "https://github.com/tgmux/swamp-zkill-r2z2"
+        },
+        {
+          "name": "@thomas/kopia",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.09.1",
+          "summary": "First release of an extension that snapshots Kopia server sources through the API its web UI uses. source_ensure waits up to changeWaitMs (default 30 s) for a change, records it pending and skips later sources while Kopia is busy, and treats a missing policy (HTTP 400) as empty while a null policy stops source_ensure.",
+          "registryUrl": "https://swamp-club.com/extensions/@thomas/kopia",
+          "repository": "https://github.com/thomas-elliott/swamp-extensions"
+        },
+        {
+          "name": "@thomas/silo",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.07.1",
+          "summary": "Silo is a new extension for administering a Silo (the maintained MinIO fork) or MinIO deployment through its S3 API and admin API, with requests signed using AWS Signature V4. This is the initial release, version 2026.12.07.1.",
+          "registryUrl": "https://swamp-club.com/extensions/@thomas/silo",
+          "repository": "https://github.com/thomas-elliott/swamp-extensions"
+        },
+        {
+          "name": "@ucsb-dreamlab/esri-ago-admin",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.09.1",
+          "summary": "This first release adds swamp behaviors for administering an Esri ArcGIS Online organization, including listing and auditing users. It is the initial version, 2026.12.09.1.",
+          "registryUrl": "https://swamp-club.com/extensions/@ucsb-dreamlab/esri-ago-admin",
+          "repository": "https://github.com/ucsb-dreamlab/swamp-extensions"
+        },
+        {
+          "name": "@ucsb-dreamlab/ucsb-campus-api",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.09.1",
+          "summary": "Adds a new swamp behaviors extension for UCSB Campus APIs, covering the Academic Calendar, Academic Curriculums, and Events. This is the initial release, version 2026.12.09.1.",
+          "registryUrl": "https://swamp-club.com/extensions/@ucsb-dreamlab/ucsb-campus-api",
+          "repository": "https://github.com/ucsb-dreamlab/swamp-extensions"
+        },
+        {
+          "name": "@vcjdeboer/agent-sdk-runner",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.11.1",
+          "summary": "Adds the @vcjdeboer/agent-sdk-runner extension in its first release, version 2026.12.11.1, which runs Claude Code turns through the Claude Agent SDK.",
+          "registryUrl": "https://swamp-club.com/extensions/@vcjdeboer/agent-sdk-runner",
+          "repository": "https://github.com/vcjdeboer/agent-sdk-runner"
+        },
+        {
+          "name": "@vcjdeboer/session-agent",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.08.1",
+          "summary": "This first release of @vcjdeboer/session-agent, now at version 2026.12.08.1, lets an AI coding agent record each of its steps as swamp data. Versions 2026.12.07.10 and 2026.12.07.11 fall in the same window.",
+          "registryUrl": "https://swamp-club.com/extensions/@vcjdeboer/session-agent",
+          "repository": "https://github.com/vcjdeboer/session-agent"
+        }
+      ]
+    },
+    {
+      "section": "updated",
+      "title": "Updated",
+      "count": 383,
+      "items": [
+        {
+          "name": "@bmonty/azure-devops",
+          "family": false,
+          "fromVersion": "2026.10.27.1",
+          "toVersion": "2026.12.12.1",
+          "summary": "The @bmonty/azure-devops extension moved from 2026.10.27.1 to 2026.12.12.1 and adds pull request actions for recording the token's identity, casting votes, and setting a pull request to auto-complete (merge) once its policies pass, with a guard against the source branch moving past the reviewed commit.",
+          "registryUrl": "https://swamp-club.com/extensions/@bmonty/azure-devops",
+          "repository": "https://github.com/bmontgomery/swamp-azure-devops"
+        },
+        {
+          "name": "@bmonty/trello",
+          "family": false,
+          "fromVersion": "2026.11.18.1",
+          "toVersion": "2026.12.12.1",
+          "summary": "The @bmonty/trello extension moved from version 2026.11.18.1 to 2026.12.12.1 and adds an updateCard method that changes a card's title and/or description. When onlyIfNameIs is set, it skips the write unless the title still matches, so a title changed by someone else is not overwritten.",
+          "registryUrl": "https://swamp-club.com/extensions/@bmonty/trello",
+          "repository": "https://github.com/bmontgomery/swamp-trello"
+        },
+        {
+          "name": "@derek/panos-scm",
+          "family": false,
+          "fromVersion": "2026.11.22.1",
+          "toVersion": "2026.12.10.2",
+          "summary": "The @derek/panos-scm extension moved from 2026.11.22.1 to 2026.12.10.2 and now adds delete for address objects, services, and security rules, plus create and update for security rules and services.",
+          "registryUrl": "https://swamp-club.com/extensions/@derek/panos-scm",
+          "repository": null
+        },
+        {
+          "name": "@dmc/forgejo",
+          "family": false,
+          "fromVersion": "2026.12.06.1",
+          "toVersion": "2026.12.11.1",
+          "summary": "Summary withheld: the generated text failed validation.",
+          "registryUrl": "https://swamp-club.com/extensions/@dmc/forgejo",
+          "repository": "https://github.com/danmcclain/swamp-extensions"
+        },
+        {
+          "name": "@funsaized/hoardarr",
+          "family": false,
+          "fromVersion": "2026.12.03.1",
+          "toVersion": "2026.12.12.1",
+          "summary": "Hoardarr moved from 2026.12.03.1 to 2026.12.12.1 across four versions, adding library inventory, artwork, collection, inbox, and brief research modules, plus new archive submit options for catalog selection and owner review.",
+          "registryUrl": "https://swamp-club.com/extensions/@funsaized/hoardarr",
+          "repository": "https://github.com/funsaized/hoardarr"
+        },
+        {
+          "name": "@gklijs/vados",
+          "family": false,
+          "fromVersion": "2026.11.02.1",
+          "toVersion": "2026.12.11.1",
+          "summary": "The @gklijs/vados extension moved from 2026.11.02.1 to 2026.12.11.1 and now wraps vados 0.7.0, adding contact form enable/disable, menu item update and removal, generate jobs, and support for all 25 social providers.",
+          "registryUrl": "https://swamp-club.com/extensions/@gklijs/vados",
+          "repository": "https://github.com/gklijs/vados-swamp"
+        },
+        {
+          "name": "@jamesakeech/hashicorp-vault",
+          "family": false,
+          "fromVersion": "2026.11.14.1",
+          "toVersion": "2026.12.13.4",
+          "summary": "Version bump from 2026.11.14.1 to 2026.12.13.4 of the HashiCorp Vault extension. Changes: secrets with a lone \"value\" key are unwrapped via a new formatter, redaction also strips JSON-escaped secret forms, and list now throws instead of returning a partial key list when a depth or key cap is hit.",
+          "registryUrl": "https://swamp-club.com/extensions/@jamesakeech/hashicorp-vault",
+          "repository": "https://github.com/jimmykeech/swamp-extensions"
+        },
+        {
+          "name": "@jamesakeech/mongodb-datastore",
+          "family": false,
+          "fromVersion": "2026.10.15.1",
+          "toVersion": "2026.12.13.12",
+          "summary": "Summary withheld: the generated text failed validation.",
+          "registryUrl": "https://swamp-club.com/extensions/@jamesakeech/mongodb-datastore",
+          "repository": "https://github.com/jimmykeech/swamp-extensions"
+        },
+        {
+          "name": "@jayr/woo-checkout-watch",
+          "family": false,
+          "fromVersion": "2026.11.27.2",
+          "toVersion": "2026.12.13.2",
+          "summary": "This release bumps the extension from 2026.11.27.2 to 2026.12.13.2 across two new versions, 2026.12.13.1 and 2026.12.13.2, with no schema changes.",
+          "registryUrl": "https://swamp-club.com/extensions/@jayr/woo-checkout-watch",
+          "repository": "https://github.com/jarutosurano/swamp-extensions"
+        },
+        {
+          "name": "@jeremy/mere-delivery",
+          "family": false,
+          "fromVersion": "2026.12.06.1",
+          "toVersion": "2026.12.11.1",
+          "summary": "Version 2026.12.11.1 of @jeremy/mere-delivery adds named commit and branch profiles with general and recipe styles, plus a message checker that refuses commit text reporting the work instead of explaining why. It also adds a COMMIT_MESSAGES.md guide and a message standards test file, and updates the workflow and tests.",
+          "registryUrl": "https://swamp-club.com/extensions/@jeremy/mere-delivery",
+          "repository": "https://github.com/jhuntwork/swamp-extensions"
+        },
+        {
+          "name": "@jeremy/mere-dev",
+          "family": false,
+          "fromVersion": "2026.12.06.1",
+          "toVersion": "2026.12.13.2",
+          "summary": "The @jeremy/mere-dev extension moved from 2026.12.06.1 to 2026.12.13.2 across twelve versions. The release adds candidate smoke-test and lifecycle-evidence modules and three new workflows, and it changes how grouped commands locate setsid (checking /usr/bin/setsid, then /bin/setsid).",
+          "registryUrl": "https://swamp-club.com/extensions/@jeremy/mere-dev",
+          "repository": "https://github.com/jhuntwork/swamp-extensions"
+        },
+        {
+          "name": "@jeremy/mere-pm-dev",
+          "family": false,
+          "fromVersion": "2026.12.06.1",
+          "toVersion": "2026.12.11.1",
+          "summary": "The extension now builds and validates the Mere package-manager source through fixed Zig commands run in a shell namespace, so no host Zig is needed.",
+          "registryUrl": "https://swamp-club.com/extensions/@jeremy/mere-pm-dev",
+          "repository": "https://github.com/jhuntwork/swamp-extensions"
+        },
+        {
+          "name": "@jeremy/mere-shell",
+          "family": false,
+          "fromVersion": "2026.11.13.3",
+          "toVersion": "2026.12.09.2",
+          "summary": "The @jeremy/mere-shell extension moved from 2026.11.13.3 to 2026.12.09.2 across two releases. Package entries can now pin an exact version as `{ name, version }`, profiles are written to content-named files so concurrent runs don't collide, and capped output keeps its start and end.",
+          "registryUrl": "https://swamp-club.com/extensions/@jeremy/mere-shell",
+          "repository": "https://github.com/jhuntwork/swamp-extensions"
+        },
+        {
+          "name": "@jpisgeek/caddy",
+          "family": false,
+          "fromVersion": "2026.10.15.1",
+          "toVersion": "2026.12.08.1",
+          "summary": "Version 2026.12.08.1 adds optional rootRedirect support to the Caddy route extension, which sends allowlisted browser GET requests for / to a local path with a 302 while other requests still proxy unchanged.",
+          "registryUrl": "https://swamp-club.com/extensions/@jpisgeek/caddy",
+          "repository": "https://github.com/jpisgeek/slog-bog/tree/caddy-2026.12.08.1/caddy"
+        },
+        {
+          "name": "@jpisgeek/firewalla",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.07.2",
+          "summary": "Initial release of the Firewalla extension (version 2026.12.07.2), which adds device and machine inventory retrieval from the Firewalla MSP API.",
+          "registryUrl": "https://swamp-club.com/extensions/@jpisgeek/firewalla",
+          "repository": "https://github.com/jpisgeek/slog-bog/tree/main/firewalla"
+        },
+        {
+          "name": "@jpisgeek/fleet-status-monitoring",
+          "family": false,
+          "fromVersion": "2026.11.09.1",
+          "toVersion": "2026.12.12.1",
+          "summary": "Fleet status monitoring moved from 2026.11.09.1 to 2026.12.12.1, adding a new assessment module that classifies health from explicit measurements and derives totals and OS coverage, and re-derives stored snapshots before display.",
+          "registryUrl": "https://swamp-club.com/extensions/@jpisgeek/fleet-status-monitoring",
+          "repository": "https://github.com/jpisgeek/slog-bog/tree/main/fleet-status-monitoring"
+        },
+        {
+          "name": "@jpisgeek/hyperv",
+          "family": false,
+          "fromVersion": "2026.11.25.1",
+          "toVersion": "2026.12.12.1",
+          "summary": "Version 2026.12.12.1 of @jpisgeek/hyperv adds an MIT license and tightens input checks: wildcard and backtick refusal for VM names, a 1 to 3600 second SSH timeout, and a new base-disk guard on deletes.",
+          "registryUrl": "https://swamp-club.com/extensions/@jpisgeek/hyperv",
+          "repository": "https://github.com/jpisgeek/slog-bog/tree/main/hyperv"
+        },
+        {
+          "name": "@jpisgeek/lmstudio",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.07.2",
+          "summary": "This is the first release of the @jpisgeek/lmstudio extension, which probes and validates an OpenAI-compatible inference endpoint before use. It ships at version 2026.12.07.2, after the earlier 2026.12.07.1 release in the same window.",
+          "registryUrl": "https://swamp-club.com/extensions/@jpisgeek/lmstudio",
+          "repository": "https://github.com/jpisgeek/slog-bog/tree/main/lmstudio"
+        },
+        {
+          "name": "@keeb/mongodb-datastore",
+          "family": false,
+          "fromVersion": "2026.09.04.1",
+          "toVersion": "2026.12.11.1",
+          "summary": "The @keeb/mongodb-datastore extension moved from 2026.09.04.1 to 2026.12.11.1, with versions 2026.12.10.1 and 2026.12.11.1 in the window. The change adds support for swamp's v3 commit-log datastore, hosted in MongoDB, alongside a v2 format gate, a MongoDB 7.10 driver upgrade, and a MongoDB 4.4+ requirement.",
+          "registryUrl": "https://swamp-club.com/extensions/@keeb/mongodb-datastore",
+          "repository": "https://github.com/keeb/swamp-mongodb-datastore"
+        },
+        {
+          "name": "@keeb/mongodb-stats",
+          "family": false,
+          "fromVersion": "2026.09.02.1",
+          "toVersion": "2026.12.13.2",
+          "summary": "Version 2026.12.13.2 of @keeb/mongodb-stats adds a new model, mongodb_datastore_drop.ts, which provides a drop_namespace method that removes a retired namespace's collections with a dry run by default, a confirm check, and a refusal if writes happened within minIdleDays.",
+          "registryUrl": "https://swamp-club.com/extensions/@keeb/mongodb-stats",
+          "repository": "https://github.com/keeb/mongo-stats"
+        },
+        {
+          "name": "@keeb/prometheus",
+          "family": false,
+          "fromVersion": "2026.10.15.2",
+          "toVersion": "2026.12.13.3",
+          "summary": "Adds an ensureScrapeJob method to the monitoring hub that inserts or replaces a Prometheus scrape job and reloads, plus a syncTargets method that writes one file_sd targets file for running fleet VMs.",
+          "registryUrl": "https://swamp-club.com/extensions/@keeb/prometheus",
+          "repository": "https://github.com/keeb/swamp-prometheus"
+        },
+        {
+          "name": "@keeb/proxmox",
+          "family": false,
+          "fromVersion": "2026.10.15.2",
+          "toVersion": "2026.12.13.1",
+          "summary": "Release 2026.12.13.1 of @keeb/proxmox adds an ensureApiToken method and an apiToken resource to the node model, which create or rotate a privilege-separated Proxmox API token and grant it a role on a path.",
+          "registryUrl": "https://swamp-club.com/extensions/@keeb/proxmox",
+          "repository": "https://github.com/keeb/swamp-proxmox"
+        },
+        {
+          "name": "@keeb/ssh",
+          "family": false,
+          "fromVersion": "2026.07.18.1",
+          "toVersion": "2026.12.12.1",
+          "summary": "The @keeb/ssh extension moved from 2026.07.18.1 to 2026.12.12.1 and gained directory sync over rsync, a writeFile method that streams content over stdin, and an upload change that creates the parent directory.",
+          "registryUrl": "https://swamp-club.com/extensions/@keeb/ssh",
+          "repository": "https://github.com/keeb/swamp-ssh"
+        },
+        {
+          "name": "@lint/media-curator",
+          "family": false,
+          "fromVersion": "2026.11.09.1",
+          "toVersion": "2026.12.11.1",
+          "summary": "Version bump of @lint/media-curator from 2026.11.09.1 to 2026.12.11.1, with the manifest description unchanged. The weekly-media-refresh workflow gained an id field, and the registry diff shows one workflow added and one removed.",
+          "registryUrl": "https://swamp-club.com/extensions/@lint/media-curator",
+          "repository": "https://github.com/sock-lint/swamp-extensions"
+        },
+        {
+          "name": "@lint/tv-curator",
+          "family": false,
+          "fromVersion": "2026.11.09.1",
+          "toVersion": "2026.12.11.1",
+          "summary": "Version bump of @lint/tv-curator from 2026.11.09.1 to 2026.12.11.1 with a one-line manifest version change and a workflow file gaining an id field for @lint/weekly-tv-refresh; no functional code changes are shown in the diff.",
+          "registryUrl": "https://swamp-club.com/extensions/@lint/tv-curator",
+          "repository": "https://github.com/sock-lint/swamp-extensions"
+        },
+        {
+          "name": "@maphew/agent-task",
+          "family": false,
+          "fromVersion": "2026.11.05.1",
+          "toVersion": "2026.12.11.1",
+          "summary": "The @maphew/agent-task extension moved from version 2026.11.05.1 to 2026.12.11.1 and adds a timeoutSeconds option to run, dispatch, and sweep that kills an agent process when its wall-clock limit is exceeded, recording timedOut in the result.",
+          "registryUrl": "https://swamp-club.com/extensions/@maphew/agent-task",
+          "repository": "https://github.com/maphew/swamp-extensions.git"
+        },
+        {
+          "name": "@mgreten/datadog-readonly",
+          "family": false,
+          "fromVersion": "2026.11.06.1",
+          "toVersion": "2026.12.08.2",
+          "summary": "Summary withheld: the generated text failed validation.",
+          "registryUrl": "https://swamp-club.com/extensions/@mgreten/datadog-readonly",
+          "repository": "https://github.com/meagerfindings/swamp-datadog-readonly"
+        },
+        {
+          "name": "@mgreten/linear",
+          "family": false,
+          "fromVersion": "2026.11.06.1",
+          "toVersion": "2026.12.10.1",
+          "summary": "Summary withheld: the generated text failed validation.",
+          "registryUrl": "https://swamp-club.com/extensions/@mgreten/linear",
+          "repository": "https://github.com/meagerfindings/swamp-linear"
+        },
+        {
+          "name": "@owonwo/agent-run",
+          "family": false,
+          "fromVersion": "2026.12.06.1",
+          "toVersion": "2026.12.11.2",
+          "summary": "Summary withheld: the generated text failed validation.",
+          "registryUrl": "https://swamp-club.com/extensions/@owonwo/agent-run",
+          "repository": null
+        },
+        {
+          "name": "@puddleworks/agent-exchange",
+          "family": false,
+          "fromVersion": "2026.12.05.1",
+          "toVersion": "2026.12.07.1",
+          "summary": "Version 2026.12.07.1 adds a one-phrase way to hand a Capture request to factory and start a factory lead on it, shown in a Herdr window tab and told to build. The build-start and lead behavior now carries a standing go-ahead, and the README, manifest, and workflows were updated to match.",
+          "registryUrl": "https://swamp-club.com/extensions/@puddleworks/agent-exchange",
+          "repository": "https://github.com/puddle-works/agent-exchange"
+        },
+        {
+          "name": "@puddleworks/capture",
+          "family": false,
+          "fromVersion": "2026.12.06.1",
+          "toVersion": "2026.12.12.1",
+          "summary": "Capture moved from 2026.12.06.1 to 2026.12.12.1, with three intermediate versions in the window.",
+          "registryUrl": "https://swamp-club.com/extensions/@puddleworks/capture",
+          "repository": "https://github.com/puddle-works/puddleworks-capture"
+        },
+        {
+          "name": "@puddleworks/puddlerouter",
+          "family": false,
+          "fromVersion": "2026.11.10.3",
+          "toVersion": "2026.12.10.1",
+          "summary": "Version 2026.12.10.1 of @puddleworks/puddlerouter changes the default hook to live mode, lets recipes answer turns without Claude, and removes @mesgme/* from the default allowlist.",
+          "registryUrl": "https://swamp-club.com/extensions/@puddleworks/puddlerouter",
+          "repository": "https://github.com/puddle-works/puddlerouter"
+        },
+        {
+          "name": "@puddleworks/puddleworks-factory",
+          "family": false,
+          "fromVersion": "2026.12.04.2",
+          "toVersion": "2026.12.09.1",
+          "summary": "The Puddleworks Factory extension moves from 2026.12.04.2 to 2026.12.09.1 and adds a reuse workflow for writing recipes or workflows into existing repos.",
+          "registryUrl": "https://swamp-club.com/extensions/@puddleworks/puddleworks-factory",
+          "repository": "https://github.com/puddle-works/puddleworks-factory"
+        },
+        {
+          "name": "@svendowideit/herdr-core",
+          "family": false,
+          "fromVersion": "2026.11.28.1",
+          "toVersion": "2026.12.14.1",
+          "summary": "Version 2026.12.14.1 adds a reload-sessions method that sends /reload to live, waiting pi sessions in one call while skipping the caller's terminal, and a sample method that reports per-terminal CPU, memory and I/O.",
+          "registryUrl": "https://swamp-club.com/extensions/@svendowideit/herdr-core",
+          "repository": "https://github.com/svendowideit/swamp-extensions"
+        },
+        {
+          "name": "@svendowideit/swamp-ide-pi-plugin",
+          "family": false,
+          "fromVersion": "2026.11.29.2",
+          "toVersion": "2026.12.13.2",
+          "summary": "Version 2026.12.13.2 of the pi addin plugin adds a pi.version label to each session, a usage method that folds per-turn token and cost events into per-session totals, and an event log setting. The lease and scope handling in the policy module is also reworked to add host, user and space identity to scopes.",
+          "registryUrl": "https://swamp-club.com/extensions/@svendowideit/swamp-ide-pi-plugin",
+          "repository": "https://github.com/svendowideit/swamp-extensions"
+        },
+        {
+          "name": "@swamp/aws",
+          "family": true,
+          "fromVersion": null,
+          "toVersion": null,
+          "summary": "Across the 302 AWS extensions, most moved to version 2026.12.11.1 with only description and manifest-version changes recorded.",
+          "registryUrl": null,
+          "repository": null,
+          "members": [
+            {
+              "name": "@swamp/aws/accessanalyzer",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/accessanalyzer"
+            },
+            {
+              "name": "@swamp/aws/accountaccess",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/accountaccess"
+            },
+            {
+              "name": "@swamp/aws/acmpca",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/acmpca"
+            },
+            {
+              "name": "@swamp/aws/agentregistry",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/agentregistry"
+            },
+            {
+              "name": "@swamp/aws/aiops",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/aiops"
+            },
+            {
+              "name": "@swamp/aws/amazonmq",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/amazonmq"
+            },
+            {
+              "name": "@swamp/aws/amplify",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/amplify"
+            },
+            {
+              "name": "@swamp/aws/amplifygen3",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/amplifygen3"
+            },
+            {
+              "name": "@swamp/aws/amplifyuibuilder",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/amplifyuibuilder"
+            },
+            {
+              "name": "@swamp/aws/apigateway",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/apigateway"
+            },
+            {
+              "name": "@swamp/aws/apigatewayv2",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/apigatewayv2"
+            },
+            {
+              "name": "@swamp/aws/apiportal",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/apiportal"
+            },
+            {
+              "name": "@swamp/aws/appconfig",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/appconfig"
+            },
+            {
+              "name": "@swamp/aws/appfabric",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/appfabric"
+            },
+            {
+              "name": "@swamp/aws/appflow",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/appflow"
+            },
+            {
+              "name": "@swamp/aws/appintegrations",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/appintegrations"
+            },
+            {
+              "name": "@swamp/aws/applicationautoscaling",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/applicationautoscaling"
+            },
+            {
+              "name": "@swamp/aws/applicationinsights",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/applicationinsights"
+            },
+            {
+              "name": "@swamp/aws/applicationsignals",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/applicationsignals"
+            },
+            {
+              "name": "@swamp/aws/apprunner",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/apprunner"
+            },
+            {
+              "name": "@swamp/aws/appstream",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/appstream"
+            },
+            {
+              "name": "@swamp/aws/appsync",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/appsync"
+            },
+            {
+              "name": "@swamp/aws/apptest",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/apptest"
+            },
+            {
+              "name": "@swamp/aws/aps",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/aps"
+            },
+            {
+              "name": "@swamp/aws/arcregionswitch",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/arcregionswitch"
+            },
+            {
+              "name": "@swamp/aws/arczonalshift",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/arczonalshift"
+            },
+            {
+              "name": "@swamp/aws/assurance",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/assurance"
+            },
+            {
+              "name": "@swamp/aws/athena",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/athena"
+            },
+            {
+              "name": "@swamp/aws/auditmanager",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/auditmanager"
+            },
+            {
+              "name": "@swamp/aws/autoscaling",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/autoscaling"
+            },
+            {
+              "name": "@swamp/aws/autoscalingplans",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/autoscalingplans"
+            },
+            {
+              "name": "@swamp/aws/awsexternalanthropic",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/awsexternalanthropic"
+            },
+            {
+              "name": "@swamp/aws/b2bi",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/b2bi"
+            },
+            {
+              "name": "@swamp/aws/backup",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/backup"
+            },
+            {
+              "name": "@swamp/aws/backupgateway",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/backupgateway"
+            },
+            {
+              "name": "@swamp/aws/batch",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/batch"
+            },
+            {
+              "name": "@swamp/aws/bcm",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/bcm"
+            },
+            {
+              "name": "@swamp/aws/bcmdataexports",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/bcmdataexports"
+            },
+            {
+              "name": "@swamp/aws/bcmpricingcalculator",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/bcmpricingcalculator"
+            },
+            {
+              "name": "@swamp/aws/bedrock",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/bedrock"
+            },
+            {
+              "name": "@swamp/aws/bedrockagentcore",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/bedrockagentcore"
+            },
+            {
+              "name": "@swamp/aws/bedrockmantle",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/bedrockmantle"
+            },
+            {
+              "name": "@swamp/aws/billing",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/billing"
+            },
+            {
+              "name": "@swamp/aws/billingconductor",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/billingconductor"
+            },
+            {
+              "name": "@swamp/aws/braket",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/braket"
+            },
+            {
+              "name": "@swamp/aws/budgets",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/budgets"
+            },
+            {
+              "name": "@swamp/aws/cases",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/cases"
+            },
+            {
+              "name": "@swamp/aws/cassandra",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/cassandra"
+            },
+            {
+              "name": "@swamp/aws/ce",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/ce"
+            },
+            {
+              "name": "@swamp/aws/certificatemanager",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/certificatemanager"
+            },
+            {
+              "name": "@swamp/aws/chatbot",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/chatbot"
+            },
+            {
+              "name": "@swamp/aws/chime",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/chime"
+            },
+            {
+              "name": "@swamp/aws/cleanrooms",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/cleanrooms"
+            },
+            {
+              "name": "@swamp/aws/cleanroomsml",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/cleanroomsml"
+            },
+            {
+              "name": "@swamp/aws/cloud9",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/cloud9"
+            },
+            {
+              "name": "@swamp/aws/cloudextensions",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/cloudextensions"
+            },
+            {
+              "name": "@swamp/aws/cloudformation",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/cloudformation"
+            },
+            {
+              "name": "@swamp/aws/cloudfront",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/cloudfront"
+            },
+            {
+              "name": "@swamp/aws/cloudhsm",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/cloudhsm"
+            },
+            {
+              "name": "@swamp/aws/cloudtrail",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/cloudtrail"
+            },
+            {
+              "name": "@swamp/aws/cloudwatch",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/cloudwatch"
+            },
+            {
+              "name": "@swamp/aws/codeartifact",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/codeartifact"
+            },
+            {
+              "name": "@swamp/aws/codebuild",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/codebuild"
+            },
+            {
+              "name": "@swamp/aws/codecommit",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/codecommit"
+            },
+            {
+              "name": "@swamp/aws/codeconnections",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/codeconnections"
+            },
+            {
+              "name": "@swamp/aws/codedeploy",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/codedeploy"
+            },
+            {
+              "name": "@swamp/aws/codeguruprofiler",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/codeguruprofiler"
+            },
+            {
+              "name": "@swamp/aws/codegurureviewer",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/codegurureviewer"
+            },
+            {
+              "name": "@swamp/aws/codepipeline",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/codepipeline"
+            },
+            {
+              "name": "@swamp/aws/codestarconnections",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/codestarconnections"
+            },
+            {
+              "name": "@swamp/aws/codestarnotifications",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/codestarnotifications"
+            },
+            {
+              "name": "@swamp/aws/cognito",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/cognito"
+            },
+            {
+              "name": "@swamp/aws/comprehend",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/comprehend"
+            },
+            {
+              "name": "@swamp/aws/computeoptimizer",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/computeoptimizer"
+            },
+            {
+              "name": "@swamp/aws/config",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/config"
+            },
+            {
+              "name": "@swamp/aws/connect",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/connect"
+            },
+            {
+              "name": "@swamp/aws/connectcampaigns",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/connectcampaigns"
+            },
+            {
+              "name": "@swamp/aws/connectcampaignsv2",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/connectcampaignsv2"
+            },
+            {
+              "name": "@swamp/aws/controltower",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/controltower"
+            },
+            {
+              "name": "@swamp/aws/credentialbroker",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/credentialbroker"
+            },
+            {
+              "name": "@swamp/aws/cur",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/cur"
+            },
+            {
+              "name": "@swamp/aws/customerprofiles",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/customerprofiles"
+            },
+            {
+              "name": "@swamp/aws/databrew",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/databrew"
+            },
+            {
+              "name": "@swamp/aws/dataexchange",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/dataexchange"
+            },
+            {
+              "name": "@swamp/aws/datapipeline",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/datapipeline"
+            },
+            {
+              "name": "@swamp/aws/datasync",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/datasync"
+            },
+            {
+              "name": "@swamp/aws/datazone",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/datazone"
+            },
+            {
+              "name": "@swamp/aws/dax",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/dax"
+            },
+            {
+              "name": "@swamp/aws/deadline",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/deadline"
+            },
+            {
+              "name": "@swamp/aws/detective",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/detective"
+            },
+            {
+              "name": "@swamp/aws/devopsagent",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/devopsagent"
+            },
+            {
+              "name": "@swamp/aws/devopsguru",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/devopsguru"
+            },
+            {
+              "name": "@swamp/aws/directconnect",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/directconnect"
+            },
+            {
+              "name": "@swamp/aws/directoryservice",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/directoryservice"
+            },
+            {
+              "name": "@swamp/aws/dlm",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/dlm"
+            },
+            {
+              "name": "@swamp/aws/dms",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/dms"
+            },
+            {
+              "name": "@swamp/aws/docdb",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/docdb"
+            },
+            {
+              "name": "@swamp/aws/docdbelastic",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/docdbelastic"
+            },
+            {
+              "name": "@swamp/aws/drs",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/drs"
+            },
+            {
+              "name": "@swamp/aws/dsql",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/dsql"
+            },
+            {
+              "name": "@swamp/aws/dynamodb",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/dynamodb"
+            },
+            {
+              "name": "@swamp/aws/ec2",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/ec2"
+            },
+            {
+              "name": "@swamp/aws/ecr",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/ecr"
+            },
+            {
+              "name": "@swamp/aws/ecs",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/ecs"
+            },
+            {
+              "name": "@swamp/aws/efs",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/efs"
+            },
+            {
+              "name": "@swamp/aws/eks",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/eks"
+            },
+            {
+              "name": "@swamp/aws/elasticache",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/elasticache"
+            },
+            {
+              "name": "@swamp/aws/elasticbeanstalk",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/elasticbeanstalk"
+            },
+            {
+              "name": "@swamp/aws/elasticloadbalancing",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/elasticloadbalancing"
+            },
+            {
+              "name": "@swamp/aws/elasticloadbalancingproxy",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/elasticloadbalancingproxy"
+            },
+            {
+              "name": "@swamp/aws/elasticloadbalancingv2",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/elasticloadbalancingv2"
+            },
+            {
+              "name": "@swamp/aws/elementalinference",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/elementalinference"
+            },
+            {
+              "name": "@swamp/aws/emr",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/emr"
+            },
+            {
+              "name": "@swamp/aws/emrcontainers",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/emrcontainers"
+            },
+            {
+              "name": "@swamp/aws/emrserverless",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/emrserverless"
+            },
+            {
+              "name": "@swamp/aws/entityresolution",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/entityresolution"
+            },
+            {
+              "name": "@swamp/aws/events",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/events"
+            },
+            {
+              "name": "@swamp/aws/eventschemas",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/eventschemas"
+            },
+            {
+              "name": "@swamp/aws/eventsv2",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/eventsv2"
+            },
+            {
+              "name": "@swamp/aws/evidently",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/evidently"
+            },
+            {
+              "name": "@swamp/aws/evs",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/evs"
+            },
+            {
+              "name": "@swamp/aws/finspace",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/finspace"
+            },
+            {
+              "name": "@swamp/aws/fis",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/fis"
+            },
+            {
+              "name": "@swamp/aws/fms",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/fms"
+            },
+            {
+              "name": "@swamp/aws/forecast",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/forecast"
+            },
+            {
+              "name": "@swamp/aws/frauddetector",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/frauddetector"
+            },
+            {
+              "name": "@swamp/aws/fsx",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/fsx"
+            },
+            {
+              "name": "@swamp/aws/gamelift",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/gamelift"
+            },
+            {
+              "name": "@swamp/aws/globalaccelerator",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/globalaccelerator"
+            },
+            {
+              "name": "@swamp/aws/glue",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/glue"
+            },
+            {
+              "name": "@swamp/aws/grafana",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/grafana"
+            },
+            {
+              "name": "@swamp/aws/greengrassv2",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/greengrassv2"
+            },
+            {
+              "name": "@swamp/aws/groundstation",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/groundstation"
+            },
+            {
+              "name": "@swamp/aws/guardduty",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/guardduty"
+            },
+            {
+              "name": "@swamp/aws/healthagent",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/healthagent"
+            },
+            {
+              "name": "@swamp/aws/healthimaging",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/healthimaging"
+            },
+            {
+              "name": "@swamp/aws/healthlake",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/healthlake"
+            },
+            {
+              "name": "@swamp/aws/iam",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/iam"
+            },
+            {
+              "name": "@swamp/aws/identitystore",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/identitystore"
+            },
+            {
+              "name": "@swamp/aws/imagebuilder",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/imagebuilder"
+            },
+            {
+              "name": "@swamp/aws/inspector",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/inspector"
+            },
+            {
+              "name": "@swamp/aws/inspectorv2",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/inspectorv2"
+            },
+            {
+              "name": "@swamp/aws/interconnect",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/interconnect"
+            },
+            {
+              "name": "@swamp/aws/internetmonitor",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/internetmonitor"
+            },
+            {
+              "name": "@swamp/aws/invoicing",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/invoicing"
+            },
+            {
+              "name": "@swamp/aws/iot",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/iot"
+            },
+            {
+              "name": "@swamp/aws/iotanalytics",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/iotanalytics"
+            },
+            {
+              "name": "@swamp/aws/iotcoredeviceadvisor",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/iotcoredeviceadvisor"
+            },
+            {
+              "name": "@swamp/aws/iotfleetwise",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/iotfleetwise"
+            },
+            {
+              "name": "@swamp/aws/iotsecuretunneling",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/iotsecuretunneling"
+            },
+            {
+              "name": "@swamp/aws/iotsitewise",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/iotsitewise"
+            },
+            {
+              "name": "@swamp/aws/iottwinmaker",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/iottwinmaker"
+            },
+            {
+              "name": "@swamp/aws/iotwireless",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/iotwireless"
+            },
+            {
+              "name": "@swamp/aws/ivs",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/ivs"
+            },
+            {
+              "name": "@swamp/aws/ivschat",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/ivschat"
+            },
+            {
+              "name": "@swamp/aws/kafkaconnect",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/kafkaconnect"
+            },
+            {
+              "name": "@swamp/aws/kendra",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/kendra"
+            },
+            {
+              "name": "@swamp/aws/kendraranking",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/kendraranking"
+            },
+            {
+              "name": "@swamp/aws/kinesis",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/kinesis"
+            },
+            {
+              "name": "@swamp/aws/kinesisanalyticsv2",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/kinesisanalyticsv2"
+            },
+            {
+              "name": "@swamp/aws/kinesisfirehose",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/kinesisfirehose"
+            },
+            {
+              "name": "@swamp/aws/kinesisvideo",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/kinesisvideo"
+            },
+            {
+              "name": "@swamp/aws/kms",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/kms"
+            },
+            {
+              "name": "@swamp/aws/lakeformation",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/lakeformation"
+            },
+            {
+              "name": "@swamp/aws/lambda",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/lambda"
+            },
+            {
+              "name": "@swamp/aws/launchwizard",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/launchwizard"
+            },
+            {
+              "name": "@swamp/aws/lex",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/lex"
+            },
+            {
+              "name": "@swamp/aws/licensemanager",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/licensemanager"
+            },
+            {
+              "name": "@swamp/aws/licensemanagerlinuxsubscriptions",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/licensemanagerlinuxsubscriptions"
+            },
+            {
+              "name": "@swamp/aws/licensemanagerusersubscriptions",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/licensemanagerusersubscriptions"
+            },
+            {
+              "name": "@swamp/aws/lightsail",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/lightsail"
+            },
+            {
+              "name": "@swamp/aws/location",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/location"
+            },
+            {
+              "name": "@swamp/aws/logs",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/logs"
+            },
+            {
+              "name": "@swamp/aws/lookoutequipment",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/lookoutequipment"
+            },
+            {
+              "name": "@swamp/aws/m2",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/m2"
+            },
+            {
+              "name": "@swamp/aws/macie",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/macie"
+            },
+            {
+              "name": "@swamp/aws/managedblockchain",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/managedblockchain"
+            },
+            {
+              "name": "@swamp/aws/mediaconnect",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/mediaconnect"
+            },
+            {
+              "name": "@swamp/aws/mediaconvert",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/mediaconvert"
+            },
+            {
+              "name": "@swamp/aws/medialive",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/medialive"
+            },
+            {
+              "name": "@swamp/aws/mediapackage",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/mediapackage"
+            },
+            {
+              "name": "@swamp/aws/mediapackagev2",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/mediapackagev2"
+            },
+            {
+              "name": "@swamp/aws/mediatailor",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/mediatailor"
+            },
+            {
+              "name": "@swamp/aws/memorydb",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/memorydb"
+            },
+            {
+              "name": "@swamp/aws/mgn",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/mgn"
+            },
+            {
+              "name": "@swamp/aws/mpa",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/mpa"
+            },
+            {
+              "name": "@swamp/aws/msk",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/msk"
+            },
+            {
+              "name": "@swamp/aws/mwaa",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/mwaa"
+            },
+            {
+              "name": "@swamp/aws/mwaaserverless",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/mwaaserverless"
+            },
+            {
+              "name": "@swamp/aws/neptune",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/neptune"
+            },
+            {
+              "name": "@swamp/aws/neptunegraph",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/neptunegraph"
+            },
+            {
+              "name": "@swamp/aws/networkfirewall",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/networkfirewall"
+            },
+            {
+              "name": "@swamp/aws/networkflowmonitor",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/networkflowmonitor"
+            },
+            {
+              "name": "@swamp/aws/networkmanager",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/networkmanager"
+            },
+            {
+              "name": "@swamp/aws/networkmonitor",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/networkmonitor"
+            },
+            {
+              "name": "@swamp/aws/networksecuritymanager",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/networksecuritymanager"
+            },
+            {
+              "name": "@swamp/aws/notifications",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/notifications"
+            },
+            {
+              "name": "@swamp/aws/notificationscontacts",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/notificationscontacts"
+            },
+            {
+              "name": "@swamp/aws/novaact",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/novaact"
+            },
+            {
+              "name": "@swamp/aws/oam",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/oam"
+            },
+            {
+              "name": "@swamp/aws/observabilityadmin",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/observabilityadmin"
+            },
+            {
+              "name": "@swamp/aws/odb",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/odb"
+            },
+            {
+              "name": "@swamp/aws/omics",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/omics"
+            },
+            {
+              "name": "@swamp/aws/opensearch",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/opensearch"
+            },
+            {
+              "name": "@swamp/aws/opensearchmemory",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/opensearchmemory"
+            },
+            {
+              "name": "@swamp/aws/opensearchserverless",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/opensearchserverless"
+            },
+            {
+              "name": "@swamp/aws/opensearchservice",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/opensearchservice"
+            },
+            {
+              "name": "@swamp/aws/organizations",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/organizations"
+            },
+            {
+              "name": "@swamp/aws/osis",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/osis"
+            },
+            {
+              "name": "@swamp/aws/outposts",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/outposts"
+            },
+            {
+              "name": "@swamp/aws/panorama",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/panorama"
+            },
+            {
+              "name": "@swamp/aws/paymentcryptography",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/paymentcryptography"
+            },
+            {
+              "name": "@swamp/aws/pcaconnectorad",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/pcaconnectorad"
+            },
+            {
+              "name": "@swamp/aws/pcaconnectorscep",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/pcaconnectorscep"
+            },
+            {
+              "name": "@swamp/aws/pcs",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/pcs"
+            },
+            {
+              "name": "@swamp/aws/personalize",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/personalize"
+            },
+            {
+              "name": "@swamp/aws/pi",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/pi"
+            },
+            {
+              "name": "@swamp/aws/pinpoint",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/pinpoint"
+            },
+            {
+              "name": "@swamp/aws/pipes",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/pipes"
+            },
+            {
+              "name": "@swamp/aws/polly",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/polly"
+            },
+            {
+              "name": "@swamp/aws/pricingplanmanager",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/pricingplanmanager"
+            },
+            {
+              "name": "@swamp/aws/proton",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/proton"
+            },
+            {
+              "name": "@swamp/aws/qbusiness",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/qbusiness"
+            },
+            {
+              "name": "@swamp/aws/qldb",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/qldb"
+            },
+            {
+              "name": "@swamp/aws/quicksight",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/quicksight"
+            },
+            {
+              "name": "@swamp/aws/ram",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/ram"
+            },
+            {
+              "name": "@swamp/aws/rbin",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/rbin"
+            },
+            {
+              "name": "@swamp/aws/rds",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/rds"
+            },
+            {
+              "name": "@swamp/aws/redshift",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/redshift"
+            },
+            {
+              "name": "@swamp/aws/redshiftserverless",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/redshiftserverless"
+            },
+            {
+              "name": "@swamp/aws/refactorspaces",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/refactorspaces"
+            },
+            {
+              "name": "@swamp/aws/rekognition",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/rekognition"
+            },
+            {
+              "name": "@swamp/aws/resiliencehub",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/resiliencehub"
+            },
+            {
+              "name": "@swamp/aws/resiliencehubv2",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/resiliencehubv2"
+            },
+            {
+              "name": "@swamp/aws/resourceexplorer2",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/resourceexplorer2"
+            },
+            {
+              "name": "@swamp/aws/resourcegroups",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/resourcegroups"
+            },
+            {
+              "name": "@swamp/aws/robomaker",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/robomaker"
+            },
+            {
+              "name": "@swamp/aws/rolesanywhere",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/rolesanywhere"
+            },
+            {
+              "name": "@swamp/aws/route53",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/route53"
+            },
+            {
+              "name": "@swamp/aws/route53globalresolver",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/route53globalresolver"
+            },
+            {
+              "name": "@swamp/aws/route53profiles",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/route53profiles"
+            },
+            {
+              "name": "@swamp/aws/route53recoverycontrol",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/route53recoverycontrol"
+            },
+            {
+              "name": "@swamp/aws/route53recoveryreadiness",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/route53recoveryreadiness"
+            },
+            {
+              "name": "@swamp/aws/route53resolver",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/route53resolver"
+            },
+            {
+              "name": "@swamp/aws/rtbfabric",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/rtbfabric"
+            },
+            {
+              "name": "@swamp/aws/rum",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/rum"
+            },
+            {
+              "name": "@swamp/aws/s3",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/s3"
+            },
+            {
+              "name": "@swamp/aws/s3express",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/s3express"
+            },
+            {
+              "name": "@swamp/aws/s3files",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/s3files"
+            },
+            {
+              "name": "@swamp/aws/s3objectlambda",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/s3objectlambda"
+            },
+            {
+              "name": "@swamp/aws/s3outposts",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/s3outposts"
+            },
+            {
+              "name": "@swamp/aws/s3tables",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/s3tables"
+            },
+            {
+              "name": "@swamp/aws/s3vectors",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/s3vectors"
+            },
+            {
+              "name": "@swamp/aws/sagemaker",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/sagemaker"
+            },
+            {
+              "name": "@swamp/aws/scheduler",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/scheduler"
+            },
+            {
+              "name": "@swamp/aws/scn",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/scn"
+            },
+            {
+              "name": "@swamp/aws/sdb",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/sdb"
+            },
+            {
+              "name": "@swamp/aws/secretsmanager",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/secretsmanager"
+            },
+            {
+              "name": "@swamp/aws/securityagent",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/securityagent"
+            },
+            {
+              "name": "@swamp/aws/securityhub",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/securityhub"
+            },
+            {
+              "name": "@swamp/aws/securitylake",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/securitylake"
+            },
+            {
+              "name": "@swamp/aws/serverlessrepo",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/serverlessrepo"
+            },
+            {
+              "name": "@swamp/aws/servicecatalog",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/servicecatalog"
+            },
+            {
+              "name": "@swamp/aws/servicecatalogappregistry",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/servicecatalogappregistry"
+            },
+            {
+              "name": "@swamp/aws/servicediscovery",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/servicediscovery"
+            },
+            {
+              "name": "@swamp/aws/ses",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/ses"
+            },
+            {
+              "name": "@swamp/aws/shield",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/shield"
+            },
+            {
+              "name": "@swamp/aws/signer",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/signer"
+            },
+            {
+              "name": "@swamp/aws/simspaceweaver",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/simspaceweaver"
+            },
+            {
+              "name": "@swamp/aws/smsvoice",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/smsvoice"
+            },
+            {
+              "name": "@swamp/aws/sns",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/sns"
+            },
+            {
+              "name": "@swamp/aws/sqs",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/sqs"
+            },
+            {
+              "name": "@swamp/aws/ssm",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/ssm"
+            },
+            {
+              "name": "@swamp/aws/ssmcontacts",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/ssmcontacts"
+            },
+            {
+              "name": "@swamp/aws/ssmguiconnect",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/ssmguiconnect"
+            },
+            {
+              "name": "@swamp/aws/ssmincidents",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/ssmincidents"
+            },
+            {
+              "name": "@swamp/aws/ssmquicksetup",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/ssmquicksetup"
+            },
+            {
+              "name": "@swamp/aws/sso",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/sso"
+            },
+            {
+              "name": "@swamp/aws/stepfunctions",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/stepfunctions"
+            },
+            {
+              "name": "@swamp/aws/storagegateway",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/storagegateway"
+            },
+            {
+              "name": "@swamp/aws/supportapp",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/supportapp"
+            },
+            {
+              "name": "@swamp/aws/supportauthz",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/supportauthz"
+            },
+            {
+              "name": "@swamp/aws/synthetics",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/synthetics"
+            },
+            {
+              "name": "@swamp/aws/systemsmanagersap",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/systemsmanagersap"
+            },
+            {
+              "name": "@swamp/aws/textract",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/textract"
+            },
+            {
+              "name": "@swamp/aws/timestream",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/timestream"
+            },
+            {
+              "name": "@swamp/aws/transcribe",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/transcribe"
+            },
+            {
+              "name": "@swamp/aws/transfer",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/transfer"
+            },
+            {
+              "name": "@swamp/aws/translate",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/translate"
+            },
+            {
+              "name": "@swamp/aws/uxc",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/uxc"
+            },
+            {
+              "name": "@swamp/aws/verifiedpermissions",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/verifiedpermissions"
+            },
+            {
+              "name": "@swamp/aws/voiceid",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/voiceid"
+            },
+            {
+              "name": "@swamp/aws/vpclattice",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/vpclattice"
+            },
+            {
+              "name": "@swamp/aws/wafv2",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/wafv2"
+            },
+            {
+              "name": "@swamp/aws/wellarchitected",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/wellarchitected"
+            },
+            {
+              "name": "@swamp/aws/wickr",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/wickr"
+            },
+            {
+              "name": "@swamp/aws/wisdom",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/wisdom"
+            },
+            {
+              "name": "@swamp/aws/workspaces",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/workspaces"
+            },
+            {
+              "name": "@swamp/aws/workspacesinstances",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/workspacesinstances"
+            },
+            {
+              "name": "@swamp/aws/workspacesthinclient",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/workspacesthinclient"
+            },
+            {
+              "name": "@swamp/aws/workspacesweb",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/workspacesweb"
+            },
+            {
+              "name": "@swamp/aws/xray",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/aws/xray"
+            }
+          ]
+        },
+        {
+          "name": "@swamp/aws-sm",
+          "family": false,
+          "fromVersion": "2026.11.26.2",
+          "toVersion": "2026.12.11.1",
+          "summary": "The aws-sm extension moves to version 2026.12.11.1 and improves how credential errors are classified.",
+          "registryUrl": "https://swamp-club.com/extensions/@swamp/aws-sm",
+          "repository": "https://github.com/swamp-club/swamp-extensions"
+        },
+        {
+          "name": "@swamp/cfgmgmt",
+          "family": false,
+          "fromVersion": "2026.11.29.1",
+          "toVersion": "2026.12.11.1",
+          "summary": "This release bumps @swamp/cfgmgmt from 2026.11.29.1 to 2026.12.11.1, with the user model gaining systemd linger and subuid/subgid range management noted in its description. Across the model files, the only code change is a no-op upgrade entry, \"No schema changes,\" added to each model.",
+          "registryUrl": "https://swamp-club.com/extensions/@swamp/cfgmgmt",
+          "repository": "https://github.com/swamp-club/swamp-extensions"
+        },
+        {
+          "name": "@swamp/cloudflare",
+          "family": true,
+          "fromVersion": null,
+          "toVersion": null,
+          "summary": "Cloudflare ai-gateway gained an optional secret_name_format setting for gateways, with a matching filter, and the Search for Agents config was added to ai-search instances. Gateway, devices, queues, and workers changes were minor, mostly updates to profiles, rules, posture, and query.",
+          "registryUrl": null,
+          "repository": null,
+          "members": [
+            {
+              "name": "@swamp/cloudflare/ai-gateway",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/cloudflare/ai-gateway"
+            },
+            {
+              "name": "@swamp/cloudflare/ai-search",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/cloudflare/ai-search"
+            },
+            {
+              "name": "@swamp/cloudflare/devices",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/cloudflare/devices"
+            },
+            {
+              "name": "@swamp/cloudflare/gateway",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/cloudflare/gateway"
+            },
+            {
+              "name": "@swamp/cloudflare/queues",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/cloudflare/queues"
+            },
+            {
+              "name": "@swamp/cloudflare/workers",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/cloudflare/workers"
+            }
+          ]
+        },
+        {
+          "name": "@swamp/digitalocean",
+          "family": false,
+          "fromVersion": "2026.12.05.1",
+          "toVersion": "2026.12.12.1",
+          "summary": "Release 2026.12.12.1 of @swamp/digitalocean adds a sandbox_workspace model and updates action gateway connection, Kubernetes, database, microvm, sandbox, and monitoring models. The action gateway connection gains update_mask, deletion_protected, api_key and reusable_by_team fields plus a new update operation.",
+          "registryUrl": "https://swamp-club.com/extensions/@swamp/digitalocean",
+          "repository": "https://github.com/swamp-club/swamp-extensions"
+        },
+        {
+          "name": "@swamp/gcp",
+          "family": true,
+          "fromVersion": null,
+          "toVersion": null,
+          "summary": "The 33 @swamp/gcp extensions were updated to new versions dated 2026.12.x, mostly from release notes listing changes to existing models plus a few additions such as the sqladmin customermanagedcertificates model, the secretmanager backups model, and the networkservices telemetrypolicies model.",
+          "registryUrl": null,
+          "repository": null,
+          "members": [
+            {
+              "name": "@swamp/gcp/aiplatform",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/gcp/aiplatform"
+            },
+            {
+              "name": "@swamp/gcp/alloydb",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/gcp/alloydb"
+            },
+            {
+              "name": "@swamp/gcp/apihub",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/gcp/apihub"
+            },
+            {
+              "name": "@swamp/gcp/artifactregistry",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/gcp/artifactregistry"
+            },
+            {
+              "name": "@swamp/gcp/baremetalsolution",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/gcp/baremetalsolution"
+            },
+            {
+              "name": "@swamp/gcp/bigquery",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/gcp/bigquery"
+            },
+            {
+              "name": "@swamp/gcp/bigqueryconnection",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/gcp/bigqueryconnection"
+            },
+            {
+              "name": "@swamp/gcp/bigtableadmin",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/gcp/bigtableadmin"
+            },
+            {
+              "name": "@swamp/gcp/ces",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/gcp/ces"
+            },
+            {
+              "name": "@swamp/gcp/chat",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/gcp/chat"
+            },
+            {
+              "name": "@swamp/gcp/clouddeploy",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/gcp/clouddeploy"
+            },
+            {
+              "name": "@swamp/gcp/connectors",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/gcp/connectors"
+            },
+            {
+              "name": "@swamp/gcp/dataform",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/gcp/dataform"
+            },
+            {
+              "name": "@swamp/gcp/datamigration",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/gcp/datamigration"
+            },
+            {
+              "name": "@swamp/gcp/dataplex",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/gcp/dataplex"
+            },
+            {
+              "name": "@swamp/gcp/dataproc",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/gcp/dataproc"
+            },
+            {
+              "name": "@swamp/gcp/discoveryengine",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/gcp/discoveryengine"
+            },
+            {
+              "name": "@swamp/gcp/displayvideo",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/gcp/displayvideo"
+            },
+            {
+              "name": "@swamp/gcp/dlp",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/gcp/dlp"
+            },
+            {
+              "name": "@swamp/gcp/firebasedataconnect",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/gcp/firebasedataconnect"
+            },
+            {
+              "name": "@swamp/gcp/gkehub",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/gcp/gkehub"
+            },
+            {
+              "name": "@swamp/gcp/gkeonprem",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/gcp/gkeonprem"
+            },
+            {
+              "name": "@swamp/gcp/iam",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/gcp/iam"
+            },
+            {
+              "name": "@swamp/gcp/identitytoolkit",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/gcp/identitytoolkit"
+            },
+            {
+              "name": "@swamp/gcp/logging",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/gcp/logging"
+            },
+            {
+              "name": "@swamp/gcp/merchantapi",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/gcp/merchantapi"
+            },
+            {
+              "name": "@swamp/gcp/networkservices",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/gcp/networkservices"
+            },
+            {
+              "name": "@swamp/gcp/privateca",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/gcp/privateca"
+            },
+            {
+              "name": "@swamp/gcp/secretmanager",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/gcp/secretmanager"
+            },
+            {
+              "name": "@swamp/gcp/securesourcemanager",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/gcp/securesourcemanager"
+            },
+            {
+              "name": "@swamp/gcp/securitycenter",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/gcp/securitycenter"
+            },
+            {
+              "name": "@swamp/gcp/sqladmin",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/gcp/sqladmin"
+            },
+            {
+              "name": "@swamp/gcp/vmmigration",
+              "registryUrl": "https://swamp-club.com/extensions/@swamp/gcp/vmmigration"
+            }
+          ]
+        },
+        {
+          "name": "@swamp/gcs-datastore",
+          "family": false,
+          "fromVersion": "2026.11.10.1",
+          "toVersion": "2026.12.09.2",
+          "summary": "Summary withheld: the generated text failed validation.",
+          "registryUrl": "https://swamp-club.com/extensions/@swamp/gcs-datastore",
+          "repository": "https://github.com/systeminit/swamp-extensions"
+        },
+        {
+          "name": "@swamp/s3-datastore",
+          "family": false,
+          "fromVersion": "2026.11.26.1",
+          "toVersion": "2026.12.11.1",
+          "summary": "The @swamp/s3-datastore extension moves from 2026.11.26.1 to 2026.12.11.1 across nine intermediate versions.",
+          "registryUrl": "https://swamp-club.com/extensions/@swamp/s3-datastore",
+          "repository": "https://github.com/systeminit/swamp-extensions"
+        },
+        {
+          "name": "@swamp/stagecraft",
+          "family": false,
+          "fromVersion": "2026.12.01.1",
+          "toVersion": "2026.12.11.1",
+          "summary": "Stagecraft moves from 2026.12.01.1 to 2026.12.11.1 and adds a studio app, a set of workflows (run-on-enter, repin, drive, drive-call), and an onEnter option for terminal stages that runs a workflow or behavior when a work item enters them.",
+          "registryUrl": "https://swamp-club.com/extensions/@swamp/stagecraft",
+          "repository": "https://github.com/swamp-club/swamp-extensions"
+        },
+        {
+          "name": "@vcjdeboer/session-suite",
+          "family": false,
+          "fromVersion": "2026.09.19.3",
+          "toVersion": "2026.12.13.1",
+          "summary": "Version 2026.12.13.1 of the session-suite extension (from 2026.09.19.3) adds a new session-agent extension, which records each step of a Claude Code agent's work, and an optional agent-sdk-runner for headless turns, along with docs and skill updates covering the new route.",
+          "registryUrl": "https://swamp-club.com/extensions/@vcjdeboer/session-suite",
+          "repository": "https://github.com/vcjdeboer/session-suite"
+        }
+      ]
+    },
+    {
+      "section": "prerelease",
+      "title": "Pre-releases (beta and RC)",
+      "count": 6,
+      "items": [
+        {
+          "name": "@figy/pi-agent",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.14.3",
+          "summary": "The @figy/pi-agent extension had its first release, now at version 2026.12.14.3, with a registry structural diff showing one modified behavior. The description says it installs and upgrades pi via @svendowideit/pi-agent, syncs the theme, and merges the models and providers configured across a fleet of machines.",
+          "registryUrl": "https://swamp-club.com/extensions/@figy/pi-agent",
+          "repository": "https://github.com/svendowideit/swamp-extensions"
+        },
+        {
+          "name": "@svendowideit/herdr-core",
+          "family": false,
+          "fromVersion": "2026.11.28.1",
+          "toVersion": "2026.12.14.2",
+          "summary": "The herdr-core extension moves from 2026.11.28.1 to 2026.12.14.2, adding a reload-sessions method that sends /reload to live, idle pi terminals while skipping the caller, a sample method that reads per-terminal CPU, memory and IO, a pi.version field on sessions, and new test files.",
+          "registryUrl": "https://swamp-club.com/extensions/@svendowideit/herdr-core",
+          "repository": "https://github.com/svendowideit/swamp-extensions"
+        },
+        {
+          "name": "@svendowideit/pi-agent",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.14.2",
+          "summary": "Initial release of the pi-agent extension, which installs, updates and themes the pi coding agent through idempotent single-job commands on any machine running swamp. It added one workflow, modified one behavior, and updated dependencies across versions 2026.12.13.1 through 2026.12.14.2.",
+          "registryUrl": "https://swamp-club.com/extensions/@svendowideit/pi-agent",
+          "repository": "https://github.com/svendowideit/swamp-extensions"
+        },
+        {
+          "name": "@svendowideit/swamp-ide",
+          "family": false,
+          "fromVersion": "2026.11.27.2",
+          "toVersion": "2026.12.13.1",
+          "summary": "Swamp IDE moved from 2026.11.27.2 to 2026.12.13.1.",
+          "registryUrl": "https://swamp-club.com/extensions/@svendowideit/swamp-ide",
+          "repository": "https://github.com/svendowideit/swamp-extensions"
+        },
+        {
+          "name": "@svendowideit/swamp-ide-pi-plugin",
+          "family": false,
+          "fromVersion": "2026.11.29.2",
+          "toVersion": "2026.12.13.3",
+          "summary": "Version 2026.12.13.3 of the swamp-ide pi addin extension records each pi session's addin version as a terminal label and adds a usage command that totals tokens and cost per session from a new activity event log.",
+          "registryUrl": "https://swamp-club.com/extensions/@svendowideit/swamp-ide-pi-plugin",
+          "repository": "https://github.com/svendowideit/swamp-extensions"
+        },
+        {
+          "name": "@vcjdeboer/session-agent",
+          "family": false,
+          "fromVersion": null,
+          "toVersion": "2026.12.07.9",
+          "summary": "This is the first release of @vcjdeboer/session-agent, now at version 2026.12.07.9 after three versions in the window (.7, .8, .9). The extension records the step-by-step actions of an AI coding agent as swamp data.",
+          "registryUrl": "https://swamp-club.com/extensions/@vcjdeboer/session-agent",
+          "repository": "https://github.com/vcjdeboer/session-agent"
+        }
+      ]
+    },
+    {
+      "section": "minor",
+      "title": "Minor updates",
+      "count": 29,
+      "items": []
+    }
+  ],
+  "swampWeekly": {
+    "available": true,
+    "items": []
+  },
+  "podcast": {
+    "available": true,
+    "items": [
+      {
+        "title": "December 7th, 2026 — AI Frontiers",
+        "episodeNumber": 19,
+        "date": "2026-12-07",
+        "url": "https://swamp-club.com/podcast/2026-12-07",
+        "description": "Episode 19 of AI Frontiers with Lee Briggs. Industry experts run down all the AI news for engineers. Adam Jacob, Paul Stack, and Nick Stinemates are…",
+        "videoUrl": "https://www.youtube.com/watch?v=xdP9pQqu1o8"
+      }
+    ]
+  },
+  "feed": {
+    "available": true,
+    "items": [
+      {
+        "title": "Your software factory is just your SDLC, automated",
+        "url": "https://swamp-club.com/feed/p/48e5450f-a622-4537-9cbf-6692defe49f5",
+        "author": "stack72",
+        "publishedAt": "2026-12-07T22:58:26.000Z",
+        "summary": "The term software factory makes it sound like a product you install. What it really is, or should be, is an automated version of your SDLC. The question is who controls it - you or agent?"
+      },
+      {
+        "title": "Prompts in, software out 🔀",
+        "url": "https://swamp-club.com/feed/p/c893165d-579e-4503-b397-b4d130cf1ac4",
+        "author": "mellens",
+        "publishedAt": "2026-12-09T17:46:16.000Z",
+        "summary": "Putting Swamp between me and Claude Code, so the questions I ask every day become workflows, not prompts."
+      },
+      {
+        "title": "Spend Some Time Working in Your Software Factory",
+        "url": "https://swamp-club.com/feed/p/31b5cac8-233c-4446-8f9a-5dcab635fdb8",
+        "author": "mellens",
+        "publishedAt": "2026-12-13T05:31:52.000Z",
+        "summary": "I’ve spent the last three months building my own software factory using Swamp as part of a collection of extensions I’m developing called Puddleworks."
+      },
+      {
+        "title": "Keep the Tape Rolling",
+        "url": "https://swamp-club.com/feed/p/c98a4282-057e-4e05-9627-143facf19710",
+        "author": "vcjdeboer",
+        "publishedAt": "2026-12-13T09:33:58.000Z",
+        "summary": "Agents are not reproducible, so record them: every step, every command, every file fingerprinted, and the exact build that played it."
+      }
+    ]
+  }
+}

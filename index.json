@@ -5,6 +5,21 @@
   "feed": "https://lastweekinswamp.club/feed.xml",
   "issues": [
     {
+      "slug": "2026-12-07",
+      "firstDay": "2026-12-07",
+      "lastDay": "2026-12-13",
+      "url": "https://lastweekinswamp.club/issues/2026-12-07.html",
+      "json": "https://lastweekinswamp.club/issues/2026-12-07.json",
+      "counts": {
+        "new": 63,
+        "updated": 383,
+        "prerelease": 6,
+        "yanked": 0,
+        "removed": 0,
+        "minor": 29
+      }
+    },
+    {
       "slug": "2026-11-30",
       "firstDay": "2026-11-30",
       "lastDay": "2026-12-06",
