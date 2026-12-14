@@ -2448,9 +2448,62 @@
       "items": []
     }
   ],
+  "announcements": {
+    "available": true,
+    "items": [
+      {
+        "date": "2026-12-11",
+        "title": "Migrate a v2 datastore to v3",
+        "author": "stack72",
+        "url": "https://swamp-club.com/manual/how-to/migrate-a-v2-datastore-to-v3",
+        "summary": "swamp datastore migrate-v3 moves an existing v2 datastore to v3 on the filesystem, S3 and S3-compatible stores, GCS, or any datastore extension that supports it. rehearse builds and verifies a v3 copy while v2 keeps working. cutover pauses writes, brings v3 up to date and switches. finish confirms, or revert goes back to v2. Writes pause for about 8 minutes per million files, and v2 stays until you delete it. With swamp serve, stop the serve before cutover and run the migration on its machine."
+      },
+      {
+        "date": "2026-12-13",
+        "title": "Behavior lifecycles are generally available",
+        "author": "stack72",
+        "url": "https://swamp-club.com/manual/tutorials/your-first-lifecycle",
+        "summary": "Lifecycles are GA as of swamp 20261213.225510.0. A lifecycle is a state machine on a behavior type: its states, the state a new behavior starts in, and the method that moves it to each next state. Swamp refuses a method run from the wrong state and records every move as versioned data. You can declare one on your own type, attach one to a type you don't own, and adopt existing behaviors into the state their data already shows. Workflows can branch on data.lifecycleState()."
+      }
+    ]
+  },
   "swampWeekly": {
     "available": true,
-    "items": []
+    "items": [
+      {
+        "date": "2026-12-11",
+        "title": "Swamp Weekly",
+        "host": "Seth",
+        "url": "https://youtu.be/tQexT2FGH4s",
+        "stories": [
+          {
+            "title": "Datastore v3: the new default",
+            "summary": "Datastore v3 has shipped and is now the default for every new datastore. Existing v2 datastores can migrate to it. v3 was built for multiplayer use and is faster and more reliable.",
+            "inProgress": false
+          },
+          {
+            "title": "swamp serve: faster dashboard, Windows login task",
+            "summary": "Several dashboard views respond faster. On Windows, serve can run as a task at login, so there's no console to keep open. Dashboard sessions also last longer between sign-ins.",
+            "inProgress": false
+          },
+          {
+            "title": "Search workflows across workspaces",
+            "summary": "Last week you could search behaviors across every workspace. Now you can search workflows too, so you can pick up where you left off without remembering which workspace had them.",
+            "inProgress": false
+          },
+          {
+            "title": "Swamp apps: clipboard, links, repo files",
+            "summary": "Apps can copy to the clipboard and use proper links. They can also reach every behavior of a given type, and read repo files you declare ahead of time.",
+            "inProgress": false
+          },
+          {
+            "title": "Stagecraft: finish hooks and fuller metrics",
+            "summary": "A terminal stage can run a finish hook when work completes. Work items now record fuller metrics, token use included. Approvals name who approved them again.",
+            "inProgress": false
+          }
+        ]
+      }
+    ]
   },
   "podcast": {
     "available": true,
