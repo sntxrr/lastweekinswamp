@@ -4844,7 +4844,41 @@
   },
   "swampWeekly": {
     "available": true,
-    "items": []
+    "items": [
+      {
+        "date": "2026-12-27",
+        "title": "the swamp release notes",
+        "host": "",
+        "url": "https://github.com/swamp-club/swamp/releases",
+        "stories": [
+          {
+            "title": "Guided onboarding is on by default",
+            "summary": "swamp start now opens the guided pages, and running swamp on its own in a terminal shows a welcome screen. You can also use swamp start from another machine over HTTPS, signing in with the same Swamp Club account. Set SWAMP_CLASSIC_FLOW=1 to go back to the old flow.",
+            "inProgress": false
+          },
+          {
+            "title": "Lifecycle triggers can send workflow signals",
+            "summary": "When an item reaches a state, or on a schedule, a lifecycle trigger can wake a waiting workflow run or start a new one. It needs a grant for the signal action on that workflow. Trigger chains can also run 100 steps deep, up from 10.",
+            "inProgress": false
+          },
+          {
+            "title": "Tag a behavior when you create it",
+            "summary": "A lifecycle that selects behaviors by tag now applies from the first method, including to behaviors a workflow creates. Existing behaviors are not retagged. Upgrade every host that shares the repo before you rely on it, because older versions ignore the tags on a workflow step.",
+            "inProgress": false
+          },
+          {
+            "title": "Remote workers can call other behaviors",
+            "summary": "A method running on a remote worker can now use context.runModel. The nested run happens on the serve host. Workers can't use it to reach command/shell or swamp's built-in types.",
+            "inProgress": false
+          },
+          {
+            "title": "Remote steps survive dropped connections",
+            "summary": "A step on a remote worker keeps running through a network drop of up to about a minute, and its result is delivered when the worker reconnects. Large uploads can still fail if the connection breaks. Upgrade serve and the workers together.",
+            "inProgress": false
+          }
+        ]
+      }
+    ]
   },
   "podcast": {
     "available": true,
